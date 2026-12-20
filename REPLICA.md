@@ -9,7 +9,7 @@ https://github.com/ossappscollective/OSS-DocumentScanner
 | `tools` submodule (Akylas/app-tools) | `affa5838b57830cba9488e594e4168dda627efab`, inlined |
 | `zxingcpp` submodule (Akylas/zxing-cpp) | `ce980f702f96ce20dd8b988fd116a2ef40b6890f`, inlined |
 | `zxingcpp/zint` nested submodule (zint/zint) | `55541e139e62b9209b71cd9b0ba9010cec28b1d9`, inlined |
-| License | MIT, see `LICENSE` (Copyright (c) 2022 Martin Guillon). Keep this notice in all copies. |
+| License | MIT, see `LICENSE` (Copyright (c) 2022 Martin Guillon, (c) 2026 itechroar). Keep both notices in all copies. |
 
 ## What is included
 
