@@ -14,7 +14,7 @@
     },
     "$com.akylas.documentscanner": {
         "app": {
-            "name": "OSS Document Scanner"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "a3",
@@ -42,7 +42,7 @@
     "always_show_card_name": "beti erakutsi txartelen izenak",
     "api_token": "API tokena",
     "app": {
-        "name": "OSS Document Scanner"
+        "name": "Dastavez Scanner"
     },
     "appearance": "Itxura",
     "appearance_settings": "gaia eta bestelako itxura-ezarpenak",

@@ -381,7 +381,7 @@
         "message": "Synchronisation privée, sans compte"
     },
     "homepage.faq.free.question": {
-        "message": "OSS Document Scanner est-il vraiment gratuit ?"
+        "message": "Dastavez Scanner est-il vraiment gratuit ?"
     },
     "homepage.faq.free.answer": {
         "message": "Oui. Il est gratuit et open source, sans publicité, sans compte et sans pistage. Le code est public sur GitHub et développé avec l'aide de la communauté."
@@ -411,7 +411,7 @@
         "message": "Android et iOS. Sur Android, vous pouvez aussi installer depuis IzzyOnDroid, les versions GitHub ou Obtainium."
     },
     "homepage.faq.cardwallet.question": {
-        "message": "Qu'est-ce que OSS Card Wallet ?"
+        "message": "Qu'est-ce que Dastavez Wallet ?"
     },
     "homepage.faq.cardwallet.answer": {
         "message": "Une application compagnon, basée sur le même moteur, pour scanner et ranger cartes de fidélité, billets, pièces d'identité et passes Passbook avec leurs codes-barres, dans un endroit privé."
@@ -429,7 +429,7 @@
         "message": "Télécharger dans l'App Store"
     },
     "homepage.hero.iconAlt": {
-        "message": "Icône de l'application OSS Document Scanner"
+        "message": "Icône de l'application Dastavez Scanner"
     },
     "homepage.hero.title": {
         "message": "Scanner de documents gratuit pour Android et iOS"
@@ -450,7 +450,7 @@
         "message": "Open source"
     },
     "homepage.hero.shot.edges": {
-        "message": "Détection automatique des bords dans OSS Document Scanner"
+        "message": "Détection automatique des bords dans Dastavez Scanner"
     },
     "homepage.hero.shot.library": {
         "message": "Bibliothèque de documents avec dossiers, étiquettes et recherche"
@@ -471,22 +471,22 @@
         "message": "Du premier scan à l'archive synchronisée, en clair ou en sombre."
     },
     "homepage.gallery.label": {
-        "message": "Aperçus de OSS Document Scanner"
+        "message": "Aperçus de Dastavez Scanner"
     },
     "homepage.gallery.altPrefix": {
-        "message": "Aperçu de OSS Document Scanner"
+        "message": "Aperçu de Dastavez Scanner"
     },
     "homepage.cardwallet.shot.stack": {
-        "message": "Cartes empilées dans OSS Card Wallet"
+        "message": "Cartes empilées dans Dastavez Wallet"
     },
     "homepage.cardwallet.shot.cards": {
-        "message": "Toutes les cartes de fidélité et d'adhésion dans OSS Card Wallet"
+        "message": "Toutes les cartes de fidélité et d'adhésion dans Dastavez Wallet"
     },
     "homepage.cardwallet.shot.pass": {
-        "message": "Carte d'embarquement importée dans OSS Card Wallet"
+        "message": "Carte d'embarquement importée dans Dastavez Wallet"
     },
     "homepage.cardwallet.iconAlt": {
-        "message": "Icône de l'application OSS Card Wallet"
+        "message": "Icône de l'application Dastavez Wallet"
     },
     "homepage.cardwallet.title": {
         "message": "Toutes vos cartes et passes dans un portefeuille privé"

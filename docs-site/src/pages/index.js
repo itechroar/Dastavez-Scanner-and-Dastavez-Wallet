@@ -73,7 +73,7 @@ const CARDWALLET_FEATURES = [
 
 const FAQ = [
     {
-        question: translate({ id: 'homepage.faq.free.question', message: 'Is OSS Document Scanner really free?' }),
+        question: translate({ id: 'homepage.faq.free.question', message: 'Is Dastavez Scanner really free?' }),
         answer: translate({
             id: 'homepage.faq.free.answer',
             message: 'Yes. It is free and open source, with no ads, no account and no tracking. The code is public on GitHub and developed with the help of the community.'
@@ -108,7 +108,7 @@ const FAQ = [
         })
     },
     {
-        question: translate({ id: 'homepage.faq.cardwallet.question', message: 'What is OSS Card Wallet?' }),
+        question: translate({ id: 'homepage.faq.cardwallet.question', message: 'What is Dastavez Wallet?' }),
         answer: translate({
             id: 'homepage.faq.cardwallet.answer',
             message: 'A companion app built on the same engine to scan and store loyalty cards, tickets, IDs and Passbook passes with their barcodes, in one private place.'
@@ -181,7 +181,7 @@ function Hero() {
                 <div className={styles.heroText}>
                     <Img
                         path="/img/icons/documentscanner-icon.png"
-                        alt={translate({ id: 'homepage.hero.iconAlt', message: 'OSS Document Scanner app icon' })}
+                        alt={translate({ id: 'homepage.hero.iconAlt', message: 'Dastavez Scanner app icon' })}
                         width="72"
                         height="72"
                         className={styles.heroIcon}
@@ -214,7 +214,7 @@ function Hero() {
                     <Shot
                         app="documentscanner"
                         index={2}
-                        alt={translate({ id: 'homepage.hero.shot.edges', message: 'Automatic edge detection in OSS Document Scanner' })}
+                        alt={translate({ id: 'homepage.hero.shot.edges', message: 'Automatic edge detection in Dastavez Scanner' })}
                         className={clsx(styles.phone, styles.phoneLeft)}
                     />
                     <Shot
@@ -289,8 +289,8 @@ function ScannerGallery() {
             <Gallery
                 app="documentscanner"
                 count={8}
-                label={translate({ id: 'homepage.gallery.label', message: 'OSS Document Scanner previews' })}
-                altPrefix={translate({ id: 'homepage.gallery.altPrefix', message: 'OSS Document Scanner preview' })}
+                label={translate({ id: 'homepage.gallery.label', message: 'Dastavez Scanner previews' })}
+                altPrefix={translate({ id: 'homepage.gallery.altPrefix', message: 'Dastavez Scanner preview' })}
             />
         </section>
     );
@@ -305,26 +305,26 @@ function CardWallet() {
                     <Shot
                         app="cardwallet"
                         index={6}
-                        alt={translate({ id: 'homepage.cardwallet.shot.stack', message: 'Cards stacked in OSS Card Wallet' })}
+                        alt={translate({ id: 'homepage.cardwallet.shot.stack', message: 'Cards stacked in Dastavez Wallet' })}
                         className={clsx(styles.phone, styles.phoneLeft)}
                     />
                     <Shot
                         app="cardwallet"
                         index={1}
-                        alt={translate({ id: 'homepage.cardwallet.shot.cards', message: 'All loyalty and membership cards in OSS Card Wallet' })}
+                        alt={translate({ id: 'homepage.cardwallet.shot.cards', message: 'All loyalty and membership cards in Dastavez Wallet' })}
                         className={clsx(styles.phone, styles.phoneCenter)}
                     />
                     <Shot
                         app="cardwallet"
                         index={4}
-                        alt={translate({ id: 'homepage.cardwallet.shot.pass', message: 'Boarding pass imported in OSS Card Wallet' })}
+                        alt={translate({ id: 'homepage.cardwallet.shot.pass', message: 'Boarding pass imported in Dastavez Wallet' })}
                         className={clsx(styles.phone, styles.phoneRight)}
                     />
                 </div>
                 <div className={styles.heroText}>
                     <Img
                         path="/img/icons/cardwallet-icon.png"
-                        alt={translate({ id: 'homepage.cardwallet.iconAlt', message: 'OSS Card Wallet app icon' })}
+                        alt={translate({ id: 'homepage.cardwallet.iconAlt', message: 'Dastavez Wallet app icon' })}
                         width="72"
                         height="72"
                         className={styles.heroIcon}

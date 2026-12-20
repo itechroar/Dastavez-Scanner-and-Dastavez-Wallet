@@ -1,7 +1,7 @@
 {
     "$com.akylas.cardwallet": {
         "app": {
-            "name": "OSS Card Wallet"
+            "name": "Dastavez Wallet"
         },
         "ios": {
             "info": {
@@ -14,7 +14,7 @@
     },
     "$com.akylas.documentscanner": {
         "app": {
-            "name": "OSS Document Scanner"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "A3",
@@ -36,7 +36,7 @@
     "always_show_card_name": "visa alltid kortnamn",
     "api_token": "API-token",
     "app": {
-        "name": "OSS Document Scanner"
+        "name": "Dastavez Scanner"
     },
     "appearance": "Utseende",
     "appearance_settings": "tema och övriga utseendeinställningar",

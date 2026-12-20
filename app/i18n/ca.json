@@ -1,7 +1,7 @@
 {
     "$com.akylas.cardwallet": {
         "app": {
-            "name": "OSS Card Wallet"
+            "name": "Dastavez Wallet"
         },
         "ios": {
             "info": {
@@ -14,7 +14,7 @@
     },
     "$com.akylas.documentscanner": {
         "app": {
-            "name": "OSS Document Scanner"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "a3",
@@ -32,7 +32,7 @@
     "always_prompt_crop_edit": "sol·licita sempre editar l'àrea del document",
     "always_prompt_crop_edit_desc": "Si escaneges amb la càmera sense el mode de processament per lots, habilitar-lo t'assegura que sempre et demanarà de confirmar/editar l'àrea del document abans de crear-lo",
     "app": {
-        "name": "OSS Document Scanner"
+        "name": "Dastavez Scanner"
     },
     "appearance": "Aparença",
     "appearance_settings": "tema i d'altres paràmetres d'aparença",

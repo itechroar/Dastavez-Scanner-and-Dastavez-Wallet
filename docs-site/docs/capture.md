@@ -7,7 +7,7 @@ slug: /capture
 
 # Capturing Documents
 
-OSS Document Scanner provides powerful capture capabilities with automatic edge detection, multiple capture modes, and batch scanning support.
+Dastavez Scanner provides powerful capture capabilities with automatic edge detection, multiple capture modes, and batch scanning support.
 
 ![Capture Screen](/img/screenshots/documentscanner/2_en-US.jpg)
 

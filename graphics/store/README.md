@@ -4,7 +4,7 @@ The scripts live in the shared `tools/store-graphics` (see its README for the fo
 This folder only holds what is specific to the apps:
 
 ```
-slides.json     slides, colors, font and capture settings of OSS Document Scanner and OSS Card Wallet
+slides.json     slides, colors, font and capture settings of Dastavez Scanner and Dastavez Wallet
 locales/        the texts of the images: en-US.json, fr-FR.json (copy one to add a language)
 maestro/        the flows taking the screens (needs the demo data of test_assets/demo)
 templates/      one Open Screenshot Generator project per app (no captures), generated, edit it with `osg studio`

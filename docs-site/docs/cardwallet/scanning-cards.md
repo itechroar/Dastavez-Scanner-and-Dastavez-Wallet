@@ -7,7 +7,7 @@ slug: /cardwallet/scanning-cards
 
 # Scanning Cards
 
-OSS CardWallet makes it easy to digitize your physical cards by scanning their barcodes.
+Dastavez Wallet makes it easy to digitize your physical cards by scanning their barcodes.
 
 ![Capture Screen](/img/screenshots/cardwallet/3_en-US.jpg)
 

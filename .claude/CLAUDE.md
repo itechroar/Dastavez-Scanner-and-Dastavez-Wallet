@@ -8,7 +8,7 @@ Shared agent docs, skills and path-scoped rules live in the `tools` submodule â€
 
 ## Two apps, one repo
 
-The same code builds **OSS DocumentScanner** (`com.akylas.documentscanner`, the default) and **OSS CardWallet** (`com.akylas.cardwallet`). `APP_ID` picks the app; the `CARD_APP` build global (`app.webpack.config.js`) is `true` for CardWallet. A change that touches shared code or `CARD_APP` branches must work in both: say which app(s) you verified.
+The same code builds **Dastavez Scanner** (`com.akylas.documentscanner`, the default) and **Dastavez Wallet** (`com.akylas.cardwallet`). `APP_ID` picks the app; the `CARD_APP` build global (`app.webpack.config.js`) is `true` for CardWallet. A change that touches shared code or `CARD_APP` branches must work in both: say which app(s) you verified.
 
 Env files, all from the **same** app (`running-the-app.md` explains why). `.env.<app>` sources its own `.env.ci.<app>`:
 

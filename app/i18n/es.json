@@ -14,7 +14,7 @@
     },
     "$com.akylas.documentscanner": {
         "app": {
-            "name": "OSS Document Scanner"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "A3",
@@ -42,7 +42,7 @@
     "always_show_card_name": "Mostrar siempre los nombres de las tarjetas",
     "api_token": "Token de API",
     "app": {
-        "name": "OSS Document Scanner"
+        "name": "Dastavez Scanner"
     },
     "appearance": "Apariencia",
     "appearance_settings": "Tema y otros ajustes de apariencia",

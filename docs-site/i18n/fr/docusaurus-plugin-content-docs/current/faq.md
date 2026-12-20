@@ -7,13 +7,13 @@ slug: /faq
 
 # Foire Aux Questions
 
-Trouvez des réponses aux questions courantes sur OSS Document Scanner et OSS CardWallet.
+Trouvez des réponses aux questions courantes sur Dastavez Scanner et Dastavez Wallet.
 
 ## Général
 
 ### Ces applications sont-elles vraiment gratuites ?
 
-Oui ! OSS Document Scanner et OSS CardWallet sont entièrement gratuits et open source. Il n'y a pas de publicités, pas d'achats intégrés, et pas de fonctionnalités premium verrouillées derrière un paywall.
+Oui ! Dastavez Scanner et Dastavez Wallet sont entièrement gratuits et open source. Il n'y a pas de publicités, pas d'achats intégrés, et pas de fonctionnalités premium verrouillées derrière un paywall.
 
 ### Mes données sont-elles privées ?
 
@@ -26,7 +26,7 @@ Absolument. Les deux applications :
 
 ### Quelle est la différence entre les deux applications ?
 
-| OSS Document Scanner            | OSS CardWallet                         |
+| Dastavez Scanner            | Dastavez Wallet                         |
 | ------------------------------- | -------------------------------------- |
 | Numériser des documents papier  | Stocker des cartes de fidélité/membres |
 | Détection automatique des bords | Scan de codes-barres                   |
@@ -201,7 +201,7 @@ Les sauvegardes sont des fichiers ZIP qui ne sont pas chiffrés par défaut. Pou
 Essayez ces étapes :
 
 1. Redémarrez votre appareil
-2. Videz le cache de l'app (Paramètres > Apps > OSS Document Scanner > Vider le cache)
+2. Videz le cache de l'app (Paramètres > Apps > Dastavez Scanner > Vider le cache)
 3. Mettez à jour vers la dernière version
 4. Réinstallez l'application (faites une sauvegarde d'abord !)
 
@@ -245,7 +245,7 @@ Essayez ces étapes :
 
 ### Comment l'application est-elle construite ?
 
-OSS Document Scanner est construit avec :
+Dastavez Scanner est construit avec :
 
 - **NativeScript** : Framework cross-platform
 - **Svelte** : Composants UI
@@ -271,7 +271,7 @@ Voir la [section Configuration de Build](https://github.com/ossappscollective/OS
 
 ## Intégration de Captures d'Écran Maestro
 
-Pour les tests automatisés et la documentation, OSS Document Scanner supporte Maestro pour la génération de captures d'écran.
+Pour les tests automatisés et la documentation, Dastavez Scanner supporte Maestro pour la génération de captures d'écran.
 
 ### Comment Générer des Captures d'Écran avec Maestro
 

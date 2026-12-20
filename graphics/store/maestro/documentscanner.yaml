@@ -1,4 +1,4 @@
-# Store screens of OSS Document Scanner, needs the demo data of test_assets/demo.
+# Store screens of Dastavez Scanner, needs the demo data of test_assets/demo.
 # env (set by scripts/capture.mjs): PAGE_POINT (first page of a document), RESULT_POINT (first search result)
 appId: com.akylas.documentscanner
 env:

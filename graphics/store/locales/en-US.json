@@ -2,7 +2,7 @@
   "apps": {
     "documentscanner": {
       "feature": {
-        "name": "OSS Document Scanner",
+        "name": "Dastavez Scanner",
         "tagline": "Scan, search and organize your documents. Free and open source."
       },
       "slides": {
@@ -80,7 +80,7 @@
     },
     "cardwallet": {
       "feature": {
-        "name": "OSS Card Wallet",
+        "name": "Dastavez Wallet",
         "tagline": "All your cards and passes in one private place. Free and open source."
       },
       "slides": {

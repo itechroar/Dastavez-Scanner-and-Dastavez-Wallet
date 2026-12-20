@@ -288,7 +288,7 @@ const config = {
                         ]
                     }
                 ],
-                copyright: `Copyright © ${new Date().getFullYear()} OSS Document Scanner & CardWallet. Built with Docusaurus.`
+                copyright: `Copyright © ${new Date().getFullYear()} Dastavez Scanner & CardWallet. Built with Docusaurus.`
             },
             prism: {
                 theme: prismThemes.github,

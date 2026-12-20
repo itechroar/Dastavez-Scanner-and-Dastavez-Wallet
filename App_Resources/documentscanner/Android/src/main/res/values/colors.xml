@@ -2,7 +2,7 @@
 <resources>
     <color name="shortcut_background">#F5F5F5</color>
     <color name="ic_launcher_background">#FFFBFF</color>
-    <color name="icon_background">#2FBF71</color>
+    <color name="icon_background">#0E7C86</color>
     <color name="seed">#2FBF71</color>
 
     <color name="md_theme_primary">#2E6A44</color>

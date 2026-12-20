@@ -5,15 +5,15 @@ sidebar_position: 1
 slug: /getting-started
 ---
 
-# Getting Started with OSS Document Scanner
+# Getting Started with Dastavez Scanner
 
-Welcome to **OSS Document Scanner**, an open-source, privacy-focused document scanning application for Android and iOS. This guide will help you get started with scanning, organizing, and exporting your documents.
+Welcome to **Dastavez Scanner**, an open-source, privacy-focused document scanning application for Android and iOS. This guide will help you get started with scanning, organizing, and exporting your documents.
 
 ## Installation
 
 ### Android
 
-You can install OSS Document Scanner on Android through:
+You can install Dastavez Scanner on Android through:
 
 - **Google Play Store**: [Download from Play Store](https://play.google.com/store/apps/details?id=com.akylas.documentscanner)
 - **IzzyOnDroid**: [Download from IzzyOnDroid](https://apt.izzysoft.de/packages/com.akylas.documentscanner)
@@ -28,7 +28,7 @@ You can install OSS Document Scanner on Android through:
 
 ![App Overview](/img/screenshots/documentscanner/1_en-US.jpg)
 
-OSS Document Scanner provides a streamlined workflow for:
+Dastavez Scanner provides a streamlined workflow for:
 
 1. **Capturing** documents using your device's camera
 2. **Editing** scans with cropping, rotation, and filters

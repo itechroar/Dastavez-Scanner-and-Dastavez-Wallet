@@ -1,4 +1,4 @@
-# Store screens of OSS Card Wallet, needs the demo data of test_assets/demo.
+# Store screens of Dastavez Wallet, needs the demo data of test_assets/demo.
 # env (set by scripts/capture.mjs): THUMB_BACK (thumbnail of the back page of a card)
 appId: com.akylas.cardwallet
 env:

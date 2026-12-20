@@ -1,6 +1,6 @@
-# OSS Document Scanner Documentation Site
+# Dastavez Scanner Documentation Site
 
-This directory contains the documentation website for OSS Document Scanner, built with [Docusaurus 3](https://docusaurus.io/).
+This directory contains the documentation website for Dastavez Scanner, built with [Docusaurus 3](https://docusaurus.io/).
 
 ## Quick Start
 

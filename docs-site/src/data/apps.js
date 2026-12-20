@@ -1,6 +1,6 @@
 export const APPS = {
     scanner: {
-        name: 'OSS Document Scanner',
+        name: 'Dastavez Scanner',
         playStore: 'https://play.google.com/store/apps/details?id=com.akylas.documentscanner',
         appStore: 'https://apps.apple.com/us/app/oss-document-scanner/id6472918564',
         izzyOnDroid: 'https://apt.izzysoft.de/packages/com.akylas.documentscanner',
@@ -10,7 +10,7 @@ export const APPS = {
         docsLink: '/getting-started'
     },
     cardwallet: {
-        name: 'OSS Card Wallet',
+        name: 'Dastavez Wallet',
         playStore: 'https://play.google.com/store/apps/details?id=com.akylas.cardwallet',
         appStore: 'https://apps.apple.com/app/oss-cardwallet/id6504414362',
         izzyOnDroid: 'https://apt.izzysoft.de/packages/com.akylas.cardwallet',

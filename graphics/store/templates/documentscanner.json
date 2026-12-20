@@ -1,7 +1,7 @@
 {
  "formatVersion": 1,
  "id": "documentscanner",
- "name": "OSS Document Scanner",
+ "name": "Dastavez Scanner",
  "description": "Store screenshots and feature graphic of documentscanner",
  "category": "screenshots",
  "timestamp": "2026-01-01T00:00:00.000Z",
@@ -4168,7 +4168,7 @@
      },
      "rotation": 0,
      "scale": 1,
-     "content": "OSS Document Scanner",
+     "content": "Dastavez Scanner",
      "fontSize": 15,
      "color": "#FFFFFF",
      "fontFamily": "Outfit",
@@ -4308,7 +4308,7 @@
    "localized": {
     "fr-FR": {
      "f-t4": {
-      "content": "OSS Document Scanner"
+      "content": "Dastavez Scanner"
      },
      "f-t5": {
       "content": "Scannez, recherchez et organisez vos documents. Gratuit et open source."

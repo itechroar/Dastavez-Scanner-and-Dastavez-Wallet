@@ -5,15 +5,15 @@ sidebar_position: 1
 slug: /cardwallet/getting-started
 ---
 
-# Getting Started with OSS CardWallet
+# Getting Started with Dastavez Wallet
 
-Welcome to **OSS CardWallet**, an open-source, privacy-focused app for storing and managing your loyalty cards, membership cards, tickets, and barcodes.
+Welcome to **Dastavez Wallet**, an open-source, privacy-focused app for storing and managing your loyalty cards, membership cards, tickets, and barcodes.
 
 ## Installation
 
 ### Android
 
-You can install OSS CardWallet on Android through:
+You can install Dastavez Wallet on Android through:
 
 - **Google Play Store**: [Download from Play Store](https://play.google.com/store/apps/details?id=com.akylas.cardwallet)
 - **IzzyOnDroid**: [Download from IzzyOnDroid](https://apt.izzysoft.de/packages/com.akylas.cardwallet)
@@ -26,7 +26,7 @@ You can install OSS CardWallet on Android through:
 
 ## What is CardWallet?
 
-OSS CardWallet helps you:
+Dastavez Wallet helps you:
 
 - **Store loyalty cards or identity cards** digitally instead of carrying physical cards
 - **Scan barcodes** from existing cards or create new ones

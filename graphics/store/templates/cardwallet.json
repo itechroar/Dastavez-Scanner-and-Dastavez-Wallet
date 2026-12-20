@@ -1,7 +1,7 @@
 {
  "formatVersion": 1,
  "id": "cardwallet",
- "name": "OSS Card Wallet",
+ "name": "Dastavez Wallet",
  "description": "Store screenshots and feature graphic of cardwallet",
  "category": "screenshots",
  "timestamp": "2026-01-01T00:00:00.000Z",
@@ -4353,7 +4353,7 @@
      },
      "rotation": 0,
      "scale": 1,
-     "content": "OSS Card Wallet",
+     "content": "Dastavez Wallet",
      "fontSize": 15,
      "color": "#FFFFFF",
      "fontFamily": "Outfit",
@@ -4493,7 +4493,7 @@
    "localized": {
     "fr-FR": {
      "f-t4": {
-      "content": "OSS Card Wallet"
+      "content": "Dastavez Wallet"
      },
      "f-t5": {
       "content": "Toutes vos cartes et passes au même endroit, en privé. Gratuit et open source."
