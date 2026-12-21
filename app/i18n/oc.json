@@ -1,12 +1,12 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "Pòrtacartas OSS"
+            "name": "Dastavez Wallet"
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
-            "name": "Numerizador de documents OSS"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "A3",
@@ -21,7 +21,7 @@
     "add_qrcode_manual": "apondre un còdi de barras manualament",
     "always": "totjorn",
     "app": {
-        "name": "Numerizador de documents OSS"
+        "name": "Dastavez Scanner"
     },
     "appearance": "Aparéncia",
     "appearance_settings": "tèma e d’autres reglatges d’aparéncia",

@@ -20,7 +20,7 @@ const backupPass = {
     page_id: 'page1',
     passType: 'pkpass',
     passData: { organizationName: 'Fake Coffee' },
-    images: { icon: '/storage/emulated/12/Android/data/com.akylas.cardwallet/files/data/doc1/page1/pkpass/icon.png' }
+    images: { icon: '/storage/emulated/12/Android/data/com.itechroar.dastavezwallet/files/data/doc1/page1/pkpass/icon.png' }
 };
 
 function createRepository() {

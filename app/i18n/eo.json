@@ -1,7 +1,7 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "Liberfontkoda Kartujo"
+            "name": "Dastavez Wallet"
         },
         "ios": {
             "info": {
@@ -12,9 +12,9 @@
             }
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
-            "name": "Liberfontkoda skanilo"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "A3",
@@ -42,7 +42,7 @@
     "always_show_card_name": "Ĉiam montri la nomon de cardoj",
     "api_token": "API-ĵetono",
     "app": {
-        "name": "Liberfontkoda Dokumento-skanilo"
+        "name": "Dastavez Scanner"
     },
     "appearance": "Aspekto",
     "appearance_settings": "Etosaj kaj alia aspektaj agordoj",

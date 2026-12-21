@@ -3,7 +3,7 @@
 #import <CoreVideo/CoreVideo.h>
 #import <Webkit/Webkit.h>
 #import "NativeScriptEmbedder.h"
-#import "nsdocumentscanner-Swift.h"
+#import "nsdastavezscanner-Swift.h"
 
 @interface OpencvDocumentProcessDelegate : NSObject <ProcessRawVideoSampleBufferDelegate>
 @property (nullable, retain, nonatomic) NSCropView *cropView;

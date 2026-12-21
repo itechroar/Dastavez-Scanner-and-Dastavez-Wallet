@@ -41,12 +41,12 @@ android {
 }
 
 // ext.artifact = [
-// 		'groupId': 'com.akylas',
+// 		'groupId': 'com.itechroar',
 // 		'id'     : 'canvas',
 // 		'version': '1.0.0',
 // 		'siteUrl': 'https://github.com',
 // 		'gitUrl' : 'https://github.com',
-// 		'userOrg': 'farfromrefug',
+// 		'userOrg': 'YOUR-ORG',
 // 		'repo'   : 'android'
 // ]
 
@@ -126,7 +126,7 @@ dependencies {
 }
 //repositories {
 //	mavenCentral()
-//	def pathToPlugin = "/home/mguillon/dev/nativescript/com.akylas.documentscanner/node_modules/@nativescript-community/ui-cameraview/platforms/android"
+//	def pathToPlugin = "/home/mguillon/dev/nativescript/com.itechroar.dastavezscanner/node_modules/@nativescript-community/ui-cameraview/platforms/android"
 //	flatDir {
 //		dirs(pathToPlugin)
 //	}

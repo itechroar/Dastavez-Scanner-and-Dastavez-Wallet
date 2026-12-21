@@ -1,2 +1,0 @@
-Bug fixes:
-- Mitigate CVE-2026-111943

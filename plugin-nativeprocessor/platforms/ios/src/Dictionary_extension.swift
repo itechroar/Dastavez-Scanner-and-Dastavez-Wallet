@@ -1,6 +1,6 @@
 //
 //  Dictionary_extension.swift
-//  nsdocumentscanner
+//  nsdastavezscanner
 //
 //  Created by Martin Guillon on 02/02/2024.
 //  Copyright © 2024 NativeScript. All rights reserved.

@@ -549,9 +549,9 @@
             const qrCodeCallback = createQRCodeCallback(QRCodeOnly ? (str) => closeModal(JSON.parse(str)) : null);
             if (__ANDROID__) {
                 const context = Utils.android.getApplicationContext();
-                processor = new com.akylas.documentscanner.CustomImageAnalysisCallback(context, nCropView, qrCodeCallback);
-                (processor as com.akylas.documentscanner.CustomImageAnalysisCallback).setDetectQRCode(QRCodeOnly);
-                (processor as com.akylas.documentscanner.CustomImageAnalysisCallback).setDetectDocuments(!QRCodeOnly);
+                processor = new com.itechroar.dastavezscanner.CustomImageAnalysisCallback(context, nCropView, qrCodeCallback);
+                (processor as com.itechroar.dastavezscanner.CustomImageAnalysisCallback).setDetectQRCode(QRCodeOnly);
+                (processor as com.itechroar.dastavezscanner.CustomImageAnalysisCallback).setDetectDocuments(!QRCodeOnly);
                 nCameraView.processor = processor;
             } else {
                 processor = OpencvDocumentProcessDelegate.alloc().initWithCropViewOnQRCode(nCropView, qrCodeCallback);

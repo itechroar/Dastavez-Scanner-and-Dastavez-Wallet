@@ -44,13 +44,13 @@ vi.mock('~/utils/constants', () => ({
     FOLDERS_DATA_FILENAME: 'folders.json'
 }));
 
-// a CardWallet page as written by createBackup: the loaded pkpass is nested in it
+// a DastavezWallet page as written by createBackup: the loaded pkpass is nested in it
 const pkpass = {
     id: 'page1_pkpass',
     page_id: 'page1',
     passType: 'pkpass',
     passData: { organizationName: 'Fake Coffee' },
-    images: { icon: '/storage/emulated/12/Android/data/com.akylas.cardwallet/files/data/doc1/page1/pkpass/icon.png' }
+    images: { icon: '/storage/emulated/12/Android/data/com.itechroar.dastavezwallet/files/data/doc1/page1/pkpass/icon.png' }
 };
 const backupPage = { id: 'page1', document_id: 'doc1', imagePath: null, pkpass_id: 'page1_pkpass', pkpass };
 

@@ -6,11 +6,11 @@ project.ext {
     cameraxVersion = '1.4.0-beta01'
 }
 android {
-    namespace 'com.documentscanner.nativeprocessor.testapplication'
+    namespace 'com.dastavezscanner.nativeprocessor.testapplication'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.documentscanner.nativeprocessor.testapplication"
+        applicationId "com.dastavezscanner.nativeprocessor.testapplication"
         minSdk 24
         targetSdk 34
         versionCode 1

@@ -46,7 +46,7 @@ export class GoogleDriveImageSyncService extends BaseImageSyncService implements
 
     override async ensureRemoteFolder(remoteFolder = this.remoteFolder) {
         if (!this.remoteFolderId) {
-            this.remoteFolderId = await getOrCreateFolder(this, remoteFolder || 'DocumentScanner');
+            this.remoteFolderId = await getOrCreateFolder(this, remoteFolder || 'DastavezScanner');
         } else if (remoteFolder !== this.remoteFolder) {
             // Navigate to or create subfolder
             await getOrCreateFolder(this, remoteFolder, this.remoteFolderId);

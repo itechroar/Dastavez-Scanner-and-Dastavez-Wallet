@@ -1,7 +1,7 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "Ví thẻ OSS"
+            "name": "Dastavez Wallet"
         },
         "ios": {
             "info": {
@@ -12,9 +12,9 @@
             }
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
-            "name": "Trình quét tài liệu OSS"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "a3",
@@ -38,7 +38,7 @@
     "always_show_card_name": "luôn hiện tên thẻ",
     "api_token": "Mã thông báo API",
     "app": {
-        "name": "Trình quét tài liệu OSS"
+        "name": "Dastavez Scanner"
     },
     "appearance": "Ngoại hình",
     "appearance_settings": "chủ đề và các thiết đặt ngoại hình khác",

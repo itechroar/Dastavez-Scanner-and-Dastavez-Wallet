@@ -1,7 +1,7 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "ארנק כרטיסים OSS"
+            "name": "Dastavez Wallet"
         },
         "ios": {
             "info": {
@@ -12,9 +12,9 @@
             }
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
-            "name": "סורק מסמכים OSS"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "a3",
@@ -42,7 +42,7 @@
     "always_show_card_name": "תמיד להציג שמות כרטיסים",
     "api_token": "אסימון API",
     "app": {
-        "name": "סורק מסמכים OSS"
+        "name": "Dastavez Scanner"
     },
     "appearance": "תצוגה",
     "appearance_settings": "ערכת עיצוב והגדרות תצוגה אחרות",

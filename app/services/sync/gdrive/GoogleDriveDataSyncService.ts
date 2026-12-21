@@ -55,7 +55,7 @@ export class GoogleDriveDataSyncService extends BaseDataSyncService implements G
     override async ensureRemoteFolder() {
         // DEV_LOG && console.log('ensureRemoteFolder', this.remoteFolder);
         if (!this.remoteFolderId) {
-            this.remoteFolderId = await getOrCreateFolder(this, this.remoteFolder || 'DocumentScanner');
+            this.remoteFolderId = await getOrCreateFolder(this, this.remoteFolder || 'DastavezScanner');
         }
     }
 

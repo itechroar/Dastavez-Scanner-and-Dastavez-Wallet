@@ -45,7 +45,7 @@ export class GoogleDrivePDFSyncService extends BasePDFSyncService implements Goo
 
     override async ensureRemoteFolder(remoteFolder = this.remoteFolder) {
         if (!this.remoteFolderId) {
-            this.remoteFolderId = await getOrCreateFolder(this, remoteFolder || 'DocumentScanner');
+            this.remoteFolderId = await getOrCreateFolder(this, remoteFolder || 'DastavezScanner');
         } else if (remoteFolder !== this.remoteFolder) {
             await getOrCreateFolder(this, remoteFolder, this.remoteFolderId);
         }

@@ -40,7 +40,7 @@ import {
     WebDAVMethodOptions
 } from './types';
 
-const DEFAULT_CONTACT_HREF = 'mail:contact@akylas.fr';
+const DEFAULT_CONTACT_HREF = 'mail:contact@YOUR-DOMAIN.example';
 
 async function _getFileContentsBuffer<T = any>(context: WebDAVClientContext, filePath: string, options: GetFileContentsOptions = {}) {
     const requestOptions = prepareRequestOptions(

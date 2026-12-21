@@ -813,7 +813,7 @@ uint32_t bitmapInfo = kCGImageAlphaPremultipliedLast;
   static dispatch_queue_t processingQueue;
   static dispatch_once_t onceToken;
   dispatch_once(&onceToken, ^{
-    processingQueue = dispatch_queue_create("com.akylas.documentscanner.frameprocessing", DISPATCH_QUEUE_SERIAL);
+    processingQueue = dispatch_queue_create("com.itechroar.dastavezscanner.frameprocessing", DISPATCH_QUEUE_SERIAL);
   });
   if (self.processingFrame) {
     return;

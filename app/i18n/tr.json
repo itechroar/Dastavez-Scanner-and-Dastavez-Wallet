@@ -1,7 +1,7 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "OSS Kart Cüzdanı"
+            "name": "Dastavez Wallet"
         },
         "ios": {
             "info": {
@@ -12,9 +12,9 @@
             }
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
-            "name": "OSS Belge Tarayıcı"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "a3",
@@ -42,7 +42,7 @@
     "always_show_card_name": "kart adlarını her zaman göster",
     "api_token": "API belirteci",
     "app": {
-        "name": "OSS Belge Tarayıcı"
+        "name": "Dastavez Scanner"
     },
     "appearance": "Görünüm",
     "appearance_settings": "Tema ve diğer görünüm ayarları",

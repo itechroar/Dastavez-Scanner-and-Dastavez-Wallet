@@ -23,7 +23,7 @@ export async function saveImage(
     }
     DEV_LOG && console.info('saveImage', imageSource, toGallery, destinationName);
     if (toGallery) {
-        com.akylas.documentscanner.utils.ImageUtil.Companion.saveBitmapToGallery(Utils.android.getApplicationContext(), imageSource.android, imageFormat, imageQuality, fileName);
+        com.itechroar.dastavezscanner.utils.ImageUtil.Companion.saveBitmapToGallery(Utils.android.getApplicationContext(), imageSource.android, imageFormat, imageQuality, fileName);
     } else if (exportDirectory.startsWith(ANDROID_CONTENT)) {
         const context = Utils.android.getApplicationContext();
         const outdocument = androidx.documentfile.provider.DocumentFile.fromTreeUri(context, android.net.Uri.parse(exportDirectory));
@@ -131,8 +131,8 @@ export function getRealPath(src: string, force = false) {
 export function updateQuickToggle() {
     const enabled = ApplicationSettings.getBoolean(SETTINGS_QUICK_TOGGLE_ENABLED, false);
     const context = Utils.android.getApplicationContext();
-    const component = new android.content.ComponentName(context, 'com.akylas.documentscanner.QuickToggleService');
-    DEV_LOG && console.log('updateQuickToggle', component, 'com.akylas.documentscanner.QuickToggleService', enabled);
+    const component = new android.content.ComponentName(context, 'com.itechroar.dastavezscanner.QuickToggleService');
+    DEV_LOG && console.log('updateQuickToggle', component, 'com.itechroar.dastavezscanner.QuickToggleService', enabled);
     const pm = context.getPackageManager();
 
     if (enabled) {
@@ -173,8 +173,8 @@ export function testGetContent() {
 }
 
 export function checkAvailableStorage(sizeBytes: number) {
-    return com.akylas.documentscanner.AndroidSharedUtils.Companion.checkAvailableStorage(sizeBytes, false);
+    return com.itechroar.dastavezscanner.AndroidSharedUtils.Companion.checkAvailableStorage(sizeBytes, false);
 }
 export function generateCodeChallenge(str: string): string {
-    return com.akylas.documentscanner.AndroidSharedUtils.Companion.generateCodeChallenge(str);
+    return com.itechroar.dastavezscanner.AndroidSharedUtils.Companion.generateCodeChallenge(str);
 }

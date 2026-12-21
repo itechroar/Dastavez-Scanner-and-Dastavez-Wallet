@@ -1,12 +1,12 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "OSS Novčanik za kartice"
+            "name": "Dastavez Wallet"
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
-            "name": "OSS skener dokumenata"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "a3",

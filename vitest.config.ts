@@ -8,7 +8,7 @@ export default defineConfig({
     define: {
         __IOS__: false,
         __ANDROID__: false,
-        __APP_ID__: JSON.stringify('com.akylas.documentscanner'),
+        __APP_ID__: JSON.stringify('com.itechroar.dastavezscanner'),
         __APP_VERSION__: JSON.stringify('0.0.0-test'),
         __APP_BUILD_NUMBER__: 0,
         __INAPP_PURCHASE_ID_PREFIX__: JSON.stringify('1'),
@@ -34,7 +34,7 @@ export default defineConfig({
         SUPPORT_URL: JSON.stringify('https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/issues'),
         STORE_LINK: JSON.stringify(''),
         STORE_REVIEW_LINK: JSON.stringify(''),
-        SPONSOR_URL: JSON.stringify('https://github.com/sponsors/farfromrefug')
+        SPONSOR_URL: JSON.stringify('https://github.com/sponsors/YOUR-SPONSOR-ID')
     },
     resolve: {
         alias: [

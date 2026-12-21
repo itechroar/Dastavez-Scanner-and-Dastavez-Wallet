@@ -1,7 +1,7 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "Fri kortlomme"
+            "name": "Dastavez Wallet"
         },
         "ios": {
             "info": {
@@ -12,9 +12,9 @@
             }
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
-            "name": "Fri dokumentskanner"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "a3",
@@ -32,7 +32,7 @@
     "always_prompt_crop_edit": "spør alltid før redigering av dokumentområde",
     "always_prompt_crop_edit_desc": "Når du tar bilder med kamera uten batch-modus, sørger dette for at du alltid blir bedt om å bekrefte/redigere dokumentområdet før dokumentet opprettes",
     "app": {
-        "name": "Fri dokumentskanner"
+        "name": "Dastavez Scanner"
     },
     "appearance": "Utseende",
     "appearance_settings": "tema og andre innstillinger for utseende",

@@ -1204,7 +1204,7 @@ export async function showImagePopoverMenu(pages: { page: OCRPage; document: OCR
                                         if (__ANDROID__ && needsCopy) {
                                             const mimeType = targetFormat === PKPassType.ESpass ? 'application/vnd.espass-espass' : 'application/vnd.apple.pkpass';
                                             const context = Utils.android.getApplicationContext();
-                                            com.akylas.documentscanner.utils.FileUtils.Companion.copyFileToDocumentFile(context, outputZipPath, mimeType, exportDirectory);
+                                            com.itechroar.dastavezscanner.utils.FileUtils.Companion.copyFileToDocumentFile(context, outputZipPath, mimeType, exportDirectory);
                                         }
                                     }
                                 );

@@ -617,7 +617,7 @@ describe.each(['spaceport.espass', 'spaceship_boarding.espass'] as const)('%s', 
     it('survives an espass round trip', () => {
         const pass = getPass(fileName);
         const espass = convertPKPassDataToEspassJson(pass, 'en');
-        expect(espass).toMatchObject({ type: 'BOARDING', app: 'cardwallet', transitType: PKPassTransitType.Generic, barCode: { format: 'AZTEC' } });
+        expect(espass).toMatchObject({ type: 'BOARDING', app: 'dastavezwallet', transitType: PKPassTransitType.Generic, barCode: { format: 'AZTEC' } });
         expect(convertEspassToPKPassData(espass)).toEqual(pass.passData);
     });
 

@@ -1,5 +1,5 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
             "name": "Dastavez Wallet"
         },
@@ -12,7 +12,7 @@
             }
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
             "name": "Dastavez Scanner"
         }
@@ -32,7 +32,7 @@
     "always_prompt_crop_edit": "altĳd vragen om document­gebied te bewerken",
     "always_prompt_crop_edit_desc": "Als u dit inschakelt vanaf de camera zonder batch­modus, zorgt u ervoor dat u altĳd wordt gevraagd het document­gebied te bevestigen/bewerken voordat u het document maakt",
     "app": {
-        "name": "OSS-document­scanner"
+        "name": "Dastavez Scanner"
     },
     "appearance": "Uiterlĳk",
     "apply": "toepassen",

@@ -1,7 +1,7 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "OSS 卡包"
+            "name": "Dastavez Wallet"
         },
         "ios": {
             "info": {
@@ -12,9 +12,9 @@
             }
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
-            "name": "OSS文档扫描"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "A3",
@@ -42,7 +42,7 @@
     "always_show_card_name": "始终显示卡名",
     "api_token": "API 令牌",
     "app": {
-        "name": "开源文件扫描器"
+        "name": "Dastavez Scanner"
     },
     "appearance": "外观",
     "appearance_settings": "主题和其他外观设置",

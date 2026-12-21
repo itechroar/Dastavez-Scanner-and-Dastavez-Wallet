@@ -59,7 +59,7 @@ function getScaleType(scaleType: ScaleType) {
 export class CropView extends View {
     createNativeView() {
         if (__ANDROID__) {
-            return new com.akylas.documentscanner.CropView(this._context);
+            return new com.itechroar.dastavezscanner.CropView(this._context);
         } else if (__IOS__) {
             return NSCropView.alloc().init();
         }

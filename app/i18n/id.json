@@ -1,7 +1,7 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "Dompet Kartu OSS"
+            "name": "Dastavez Wallet"
         },
         "ios": {
             "info": {
@@ -12,9 +12,9 @@
             }
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
-            "name": "Pemindai Dokumen OSS"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "a3",
@@ -36,7 +36,7 @@
     "always_show_card_name": "selalu tampilkan nama kartu",
     "api_token": "token API",
     "app": {
-        "name": "Pemindai Dokumen OSS"
+        "name": "Dastavez Scanner"
     },
     "appearance": "Tampilan",
     "appearance_settings": "pengaturan tema dan tampilan lainnya",

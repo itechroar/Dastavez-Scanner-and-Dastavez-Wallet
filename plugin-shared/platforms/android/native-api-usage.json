@@ -1,7 +1,7 @@
 {
     "uses": [
-        "com.akylas.documentscanner:AndroidSharedUtils",
-        "com.akylas.documentscanner:AndroidSharedUtils.Companion",
+        "com.itechroar.dastavezscanner:AndroidSharedUtils",
+        "com.itechroar.dastavezscanner:AndroidSharedUtils.Companion",
         "android.graphics:Bitmap.CompressFormat",
         "android.view:OrientationEventListener",
         "com.google.android.material.color:DynamicColors",

@@ -1,0 +1,11 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+      android:shortcutId="compose"
+      android:icon="@mipmap/shortcut_camera"
+      android:shortcutShortLabel="@string/camera">
+      <intent
+        android:action="com.itechroar.dastavezwallet.OPEN_CAMERA"
+        android:targetClass="com.itechroar.dastavezwallet.MainActivity" 
+        android:targetPackage="com.itechroar.dastavezwallet" />
+    </shortcut>
+  </shortcuts>

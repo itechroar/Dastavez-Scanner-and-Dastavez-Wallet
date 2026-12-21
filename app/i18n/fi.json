@@ -1,7 +1,7 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "OSS-lompakko"
+            "name": "Dastavez Wallet"
         },
         "ios": {
             "info": {
@@ -12,14 +12,14 @@
             }
         }
     },
-    "$com.akylas.carwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "OSS-kortin lompakko"
+            "name": "Dastavez Wallet"
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
-            "name": "OSS Skanneri"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "a3",
@@ -37,7 +37,7 @@
     "always_prompt_crop_edit": "pyydä aina asiakirjan alueen muokkaamiseksi",
     "always_prompt_crop_edit_desc": "Kun kuvaat kamerasta ilman erätilaa, varmista, että sinua pyydetään aina vahvistamaan/muokkaamaan asiakirjan alue ennen asiakirjan luomista",
     "app": {
-        "name": "OSS-asiakirjaskanneri"
+        "name": "Dastavez Scanner"
     },
     "apply": "sovella",
     "ask_everytime": "kysy joka kerta",

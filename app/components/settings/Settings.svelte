@@ -823,10 +823,10 @@
                 case 'sponsor':
                     switch (item.type) {
                         case 'librepay':
-                            openLink('https://liberapay.com/farfromrefuge');
+                            openLink('https://YOUR-SPONSOR-LINK.example/liberapay');
                             break;
                         case 'patreon':
-                            openLink('https://patreon.com/farfromrefuge');
+                            openLink('https://YOUR-SPONSOR-LINK.example/patreon');
                             break;
 
                         default:
@@ -1059,7 +1059,7 @@
                     height={40}
                     margin="0 10 0 10"
                     rippleColor="white"
-                    src="~/assets/images/librepay.png"
+                    src="~/assets/images/sponsor_heart.png"
                     verticalAlignment="center"
                     on:tap={(event) => onTap({ id: 'sponsor', type: 'librepay' }, event)} />
                 <image
@@ -1067,7 +1067,7 @@
                     col={2}
                     height={40}
                     rippleColor="#f96754"
-                    src="~/assets/images/patreon.png"
+                    src="~/assets/images/sponsor_coffee.png"
                     verticalAlignment="center"
                     on:tap={(event) => onTap({ id: 'sponsor', type: 'patreon' }, event)} />
             {/if}

@@ -1,5 +1,5 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "ios": {
             "info": {
                 "plist": {
@@ -9,7 +9,7 @@
             }
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
             "name": "Dastavez Scanner"
         }

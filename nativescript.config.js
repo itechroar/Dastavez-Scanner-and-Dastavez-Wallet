@@ -4,14 +4,14 @@ const loggingEnabled = !!process.env['NS_LOGGING'];
 const playstoreBuild = !!process.env['PLAY_STORE_BUILD'];
 
 const id = process.env['APP_ID'];
-const CARD_APP = id === 'com.akylas.cardwallet';
-// the akylas runtime lacks the Mac Catalyst fixes of @nativescript/ios 9.1
+const CARD_APP = id === 'com.itechroar.dastavezwallet';
+// the Akylas runtime fork lacks the Mac Catalyst fixes of @nativescript/ios 9.1
 const catalystBuild = process.argv.includes('catalyst');
 module.exports = {
     ignoredNativeDependencies: [].concat(sentryEnabled ? [] : ['@nativescript-community/sentry']).concat(playstoreBuild ? [] : ['@akylas/nativescript-inapp-purchase']),
-    id: id || 'com.akylas.documentscanner',
-    appResourcesPath: process.env['APP_RESOURCES'] || 'App_Resources/documentscanner',
-    buildPath: process.env['APP_BUILD_PATH'] || 'build/documentscanner',
+    id: id || 'com.itechroar.dastavezscanner',
+    appResourcesPath: process.env['APP_RESOURCES'] || 'App_Resources/dastavezscanner',
+    buildPath: process.env['APP_BUILD_PATH'] || 'build/dastavezscanner',
     corePackageName: '@akylas/nativescript',
     webpackPackageName: '@akylas/nativescript-webpack',
     webpackConfigPath: 'app.webpack.config.js',
@@ -31,15 +31,15 @@ module.exports = {
             'plugin-nativeprocessor': {
                 // based on the app the plugin is built with our without qrcode.
                 // so both apps cant use the same aar. we use a suffix to differentiate them
-                aarSuffix: CARD_APP ? '-cardwallet' : '-documentscanner'
+                aarSuffix: CARD_APP ? '-dastavezwallet' : '-dastavezscanner'
             }
         },
         runtimePackageName: '@nativescript/android-quickjs-ng',
         gradleVersion: '9.7.1',
         markingMode: 'none',
         codeCache: true,
-        // for cardwallet we enable qrcode. and then we filter aar to only use the one we want
-        gradleArgs: CARD_APP ? ['-PwithQRCode', '-PaarIgnoreFilter=**/*documentscanner*'] : ['-PaarIgnoreFilter=**/*cardwallet*'],
+        // for dastavezwallet we enable qrcode. and then we filter aar to only use the one we want
+        gradleArgs: CARD_APP ? ['-PwithQRCode', '-PaarIgnoreFilter=**/*dastavezscanner*'] : ['-PaarIgnoreFilter=**/*dastavezwallet*'],
         enableMultithreadedJavascript: false,
         handleTimeZoneChanges: true,
         ...(loggingEnabled

@@ -493,7 +493,7 @@ export class PageRepository extends BaseRepository<OCRPage, Page> {
     );
 
     async createTables() {
-        // pkpass_id references PKPass, only present in CardWallet
+        // pkpass_id references PKPass, only present in DastavezWallet
         const cardColumns = CARD_APP
             ? `,
             qrcode TEXT,

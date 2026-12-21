@@ -15,7 +15,7 @@
                 autoSync: false,
                 enabled: true,
                 color: SERVICES_SYNC_COLOR[serviceType] as string | Color,
-                remoteFolder: CARD_APP ? 'OSSCardWallet' : 'OSSDocumentScanner'
+                remoteFolder: CARD_APP ? 'Dastavez Wallet' : 'Dastavez Scanner'
             },
             data
         )

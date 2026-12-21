@@ -5,10 +5,10 @@
 /// <reference path="android-declarations.d.ts"/>
 
 declare namespace com {
-    export namespace akylas {
-        export namespace documentscanner {
-            export abstract class AbstractBiMap<K, V> extends com.akylas.documentscanner.MutableBiMap<any, any> {
-                public static class: java.lang.Class<com.akylas.documentscanner.AbstractBiMap<any, any>>;
+    export namespace itechroar {
+        export namespace dastavezscanner {
+            export abstract class AbstractBiMap<K, V> extends com.itechroar.dastavezscanner.MutableBiMap<any, any> {
+                public static class: java.lang.Class<com.itechroar.dastavezscanner.AbstractBiMap<any, any>>;
                 public getKeys(): java.util.Set<any>;
                 public getValues(): java.util.Set<any>;
                 public static copyOf(map: java.util.Map<any, any>): java.util.Map<any, any>;
@@ -49,16 +49,16 @@ declare namespace com {
                 public keySet(): java.util.Set<any>;
                 public computeIfAbsent(key: any, mappingFunction: any /* any*/): any;
                 public size(): number;
-                public getInverse(): com.akylas.documentscanner.BiMap<any, any>;
+                public getInverse(): com.itechroar.dastavezscanner.BiMap<any, any>;
                 public putIfAbsent(key: any, value: any): any;
                 public put(param0: any, param1: any): any;
                 public compute(key: any, remappingFunction: any /* any<any,any,any>*/): any;
-                public getInverse(): com.akylas.documentscanner.MutableBiMap<any, any>;
+                public getInverse(): com.itechroar.dastavezscanner.MutableBiMap<any, any>;
                 public merge(key: any, value: any, remappingFunction: any /* any<any,any,any>*/): any;
             }
             export namespace AbstractBiMap {
                 export class BiMapEntry extends java.lang.Object {
-                    public static class: java.lang.Class<com.akylas.documentscanner.AbstractBiMap.BiMapEntry>;
+                    public static class: java.lang.Class<com.itechroar.dastavezscanner.AbstractBiMap.BiMapEntry>;
                     public setValue(a: any): any;
                     public equals(param0: any): boolean;
                     public static comparingByValue(cmp: java.util.Comparator<any>): java.util.Comparator<any>;
@@ -72,7 +72,7 @@ declare namespace com {
                     public setValue(param0: any): any;
                 }
                 export class BiMapSet<T> extends java.lang.Object {
-                    public static class: java.lang.Class<com.akylas.documentscanner.AbstractBiMap.BiMapSet<any>>;
+                    public static class: java.lang.Class<com.itechroar.dastavezscanner.AbstractBiMap.BiMapSet<any>>;
                     public addAll(param0: java.util.Collection<any>): boolean;
                     public isEmpty(): boolean;
                     public add(param0: any): boolean;
@@ -109,7 +109,7 @@ declare namespace com {
                     public toArray(array: androidNative.Array<any>): androidNative.Array<any>;
                 }
                 export class BiMapSetIterator<T> extends java.lang.Object {
-                    public static class: java.lang.Class<com.akylas.documentscanner.AbstractBiMap.BiMapSetIterator<any>>;
+                    public static class: java.lang.Class<com.itechroar.dastavezscanner.AbstractBiMap.BiMapSetIterator<any>>;
                     public constructor(this$0: java.util.Iterator<any>, iterator: any, keyGetter: any);
                     public next(): T;
                     public hasNext(): boolean;
@@ -121,14 +121,14 @@ declare namespace com {
 }
 
 declare namespace com {
-    export namespace akylas {
-        export namespace documentscanner {
+    export namespace itechroar {
+        export namespace dastavezscanner {
             export class AutoScanHandler extends java.lang.Object {
-                public static class: java.lang.Class<com.akylas.documentscanner.AutoScanHandler>;
+                public static class: java.lang.Class<com.itechroar.dastavezscanner.AutoScanHandler>;
                 public clearAll(): void;
-                public constructor(context: globalAndroid.content.Context, cropView: com.akylas.documentscanner.CropView);
+                public constructor(context: globalAndroid.content.Context, cropView: com.itechroar.dastavezscanner.CropView);
                 public setPreAutoScanDelay(a: number): void;
-                public constructor(context: globalAndroid.content.Context, cropView: com.akylas.documentscanner.CropView, onAutoScan: com.akylas.documentscanner.AutoScanHandler.OnAutoScan);
+                public constructor(context: globalAndroid.content.Context, cropView: com.itechroar.dastavezscanner.CropView, onAutoScan: com.itechroar.dastavezscanner.AutoScanHandler.OnAutoScan);
                 public setDistanceThreshod(a: number): void;
                 public setAutoScanDuration(a: number): void;
                 public constructor(context: globalAndroid.content.Context);
@@ -148,9 +148,9 @@ declare namespace com {
                     function getHash(points: java.util.List<any>): number;
                 }
                 export class OnAutoScan extends java.lang.Object {
-                    public static class: java.lang.Class<com.akylas.documentscanner.AutoScanHandler.OnAutoScan>;
+                    public static class: java.lang.Class<com.itechroar.dastavezscanner.AutoScanHandler.OnAutoScan>;
                     /**
-                     * Constructs a new instance of the com.akylas.documentscanner.AutoScanHandler$OnAutoScan interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
+                     * Constructs a new instance of the com.itechroar.dastavezscanner.AutoScanHandler$OnAutoScan interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
                      */
                     public constructor(implementation: { onAutoScan(param0: string): void });
                     public constructor();
@@ -162,16 +162,16 @@ declare namespace com {
 }
 
 declare namespace com {
-    export namespace akylas {
-        export namespace documentscanner {
+    export namespace itechroar {
+        export namespace dastavezscanner {
             export class BiMap<K, V> extends java.lang.Object {
-                public static class: java.lang.Class<com.akylas.documentscanner.BiMap<any, any>>;
+                public static class: java.lang.Class<com.itechroar.dastavezscanner.BiMap<any, any>>;
                 /**
-                 * Constructs a new instance of the com.akylas.documentscanner.BiMap<any,any> interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
+                 * Constructs a new instance of the com.itechroar.dastavezscanner.BiMap<any,any> interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
                  */
                 public constructor(implementation: {
                     getValues(): java.util.Set<V>;
-                    getInverse(): com.akylas.documentscanner.BiMap<V, K>;
+                    getInverse(): com.itechroar.dastavezscanner.BiMap<V, K>;
                     size(): number;
                     isEmpty(): boolean;
                     containsKey(param0: any): boolean;
@@ -270,7 +270,7 @@ declare namespace com {
                 public replaceAll(function_: any /* any<any,any,any>*/): void;
                 public static entry(k: any, v: any): java.util.Map.Entry<any, any>;
                 public hashCode(): number;
-                public getInverse(): com.akylas.documentscanner.BiMap<V, K>;
+                public getInverse(): com.itechroar.dastavezscanner.BiMap<V, K>;
                 public clear(): void;
                 public equals(param0: any): boolean;
                 public remove(key: any, value: any): boolean;
@@ -289,10 +289,10 @@ declare namespace com {
 }
 
 declare namespace com {
-    export namespace akylas {
-        export namespace documentscanner {
+    export namespace itechroar {
+        export namespace dastavezscanner {
             export class CropView extends globalAndroid.view.View {
-                public static class: java.lang.Class<com.akylas.documentscanner.CropView>;
+                public static class: java.lang.Class<com.itechroar.dastavezscanner.CropView>;
                 public setAnimationDuration(a: number): void;
                 public getStrokeWidth(): number;
                 public getScale(): number;
@@ -341,18 +341,18 @@ declare namespace com {
 }
 
 declare namespace com {
-    export namespace akylas {
-        export namespace documentscanner {
+    export namespace itechroar {
+        export namespace dastavezscanner {
             export class CustomImageAnalysisCallback extends java.lang.Object {
-                public static class: java.lang.Class<com.akylas.documentscanner.CustomImageAnalysisCallback>;
+                public static class: java.lang.Class<com.itechroar.dastavezscanner.CustomImageAnalysisCallback>;
                 public setDetectQRCode(a: boolean): void;
-                public constructor(context: globalAndroid.content.Context, cropView: com.akylas.documentscanner.CropView);
+                public constructor(context: globalAndroid.content.Context, cropView: com.itechroar.dastavezscanner.CropView);
                 public constructor(context: globalAndroid.content.Context);
-                public getAutoScanHandler(): com.akylas.documentscanner.AutoScanHandler;
+                public getAutoScanHandler(): com.itechroar.dastavezscanner.AutoScanHandler;
                 public getDetectDocuments(): boolean;
                 public getPreviewResizeThreshold(): number;
-                public constructor(context: globalAndroid.content.Context, cropView: com.akylas.documentscanner.CropView, onQRCode: com.akylas.documentscanner.CustomImageAnalysisCallback.OnQRCode);
-                public setAutoScanHandler(value: com.akylas.documentscanner.AutoScanHandler): void;
+                public constructor(context: globalAndroid.content.Context, cropView: com.itechroar.dastavezscanner.CropView, onQRCode: com.itechroar.dastavezscanner.CustomImageAnalysisCallback.OnQRCode);
+                public setAutoScanHandler(value: com.itechroar.dastavezscanner.AutoScanHandler): void;
                 public setDetectDocuments(a: boolean): void;
                 public getDetectQRCode(): boolean;
                 public getDetectQRCodeOptions(): string;
@@ -362,34 +362,34 @@ declare namespace com {
             }
             export namespace CustomImageAnalysisCallback {
                 export namespace Companion {
-                    function generateQRCodeSVG(text: string, format: string, sizeHint: number, callback: com.akylas.documentscanner.utils.FunctionCallback): void;
+                    function generateQRCodeSVG(text: string, format: string, sizeHint: number, callback: com.itechroar.dastavezscanner.utils.FunctionCallback): void;
                     function generateQRCodeSync(text: string, format: string, width: number, height: number): globalAndroid.graphics.Bitmap;
                     function cropDocument(
                         bitmap: globalAndroid.graphics.Bitmap,
                         quads: string,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         transforms: string,
                         saveInFolder: string,
                         fileName: string
                     ): void;
-                    function getJSONDocumentCorners(image: globalAndroid.graphics.Bitmap, callback: com.akylas.documentscanner.utils.FunctionCallback): void;
+                    function getJSONDocumentCorners(image: globalAndroid.graphics.Bitmap, callback: com.itechroar.dastavezscanner.utils.FunctionCallback): void;
                     function ocrDocument(
                         bitmap: globalAndroid.graphics.Bitmap,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         options: string,
-                        progress: com.akylas.documentscanner.CustomImageAnalysisCallback.FunctionCallbackProgress
+                        progress: com.itechroar.dastavezscanner.CustomImageAnalysisCallback.FunctionCallbackProgress
                     ): void;
-                    function getColorPalette(image: globalAndroid.graphics.Bitmap, callback: com.akylas.documentscanner.utils.FunctionCallback): void;
+                    function getColorPalette(image: globalAndroid.graphics.Bitmap, callback: com.itechroar.dastavezscanner.utils.FunctionCallback): void;
                     function generateQRCodeSVGSync(text: string, format: string, sizeHint: number, options: string): string;
-                    function ocrDocument(bitmap: globalAndroid.graphics.Bitmap, callback: com.akylas.documentscanner.utils.FunctionCallback): void;
+                    function ocrDocument(bitmap: globalAndroid.graphics.Bitmap, callback: com.itechroar.dastavezscanner.utils.FunctionCallback): void;
                     function readQRCodeSync(bitmap: globalAndroid.graphics.Bitmap, options: string, scale: number): string;
                     function getColorPaletteSync(bitmap: globalAndroid.graphics.Bitmap, shrunkImageHeight: number): string;
                     function getColorPaletteSync(bitmap: globalAndroid.graphics.Bitmap, shrunkImageHeight: number, colorsFilterDistanceThreshold: number, nbColors: number): string;
                     function pointFromJSONArray(i: org.json.JSONArray, list: number): java.util.List<globalAndroid.graphics.Point>;
-                    function ocrDocumentSync(bitmap: globalAndroid.graphics.Bitmap, callback: com.akylas.documentscanner.utils.FunctionCallback, options: string): void;
+                    function ocrDocumentSync(bitmap: globalAndroid.graphics.Bitmap, callback: com.itechroar.dastavezscanner.utils.FunctionCallback, options: string): void;
                     function getJSONDocumentCorners(
                         image: globalAndroid.graphics.Bitmap,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         shrunkImageHeight: number,
                         imageRotation: number,
                         scale: number,
@@ -400,24 +400,24 @@ declare namespace com {
                         context: globalAndroid.content.Context,
                         src: string,
                         quads: string,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         options: string
                     ): void;
                     function ocrDocumentFromFile(
                         context: globalAndroid.content.Context,
                         src: string,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         options: string,
-                        progress: com.akylas.documentscanner.CustomImageAnalysisCallback.FunctionCallbackProgress
+                        progress: com.itechroar.dastavezscanner.CustomImageAnalysisCallback.FunctionCallbackProgress
                     ): void;
                     function readQRCodeSync(bitmap: globalAndroid.graphics.Bitmap): string;
                     function generateQRCodeSync(text: string, format: string, width: number, height: number, options: string): globalAndroid.graphics.Bitmap;
-                    function ocrDocument(bitmap: globalAndroid.graphics.Bitmap, callback: com.akylas.documentscanner.utils.FunctionCallback, options: string): void;
-                    function getJSONDocumentCornersFromFile(context: globalAndroid.content.Context, src: string, callback: com.akylas.documentscanner.utils.FunctionCallback, options: string): void;
+                    function ocrDocument(bitmap: globalAndroid.graphics.Bitmap, callback: com.itechroar.dastavezscanner.utils.FunctionCallback, options: string): void;
+                    function getJSONDocumentCornersFromFile(context: globalAndroid.content.Context, src: string, callback: com.itechroar.dastavezscanner.utils.FunctionCallback, options: string): void;
                     function getColorPaletteFromFile(
                         context: globalAndroid.content.Context,
                         src: string,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         shrunkImageHeight: number,
                         colorsFilterDistanceThreshold: number,
                         nbColors: number,
@@ -427,40 +427,40 @@ declare namespace com {
                     function cropDocumentSync(bitmap: globalAndroid.graphics.Bitmap, quads: string, transforms: string, saveInFolder: string, fileName: string): any;
                     function getJSONDocumentCornersSync(bitmap: globalAndroid.graphics.Bitmap): string;
                     function cropDocumentSync(out: globalAndroid.graphics.Bitmap, imagePath: string, result: string, e: string, a: string, cropWidth: string, cropHeight: number): any;
-                    function getColorPaletteFromFile(context: globalAndroid.content.Context, src: string, callback: com.akylas.documentscanner.utils.FunctionCallback, options: string): void;
+                    function getColorPaletteFromFile(context: globalAndroid.content.Context, src: string, callback: com.itechroar.dastavezscanner.utils.FunctionCallback, options: string): void;
                     function getColorPaletteFromFile(
                         context: globalAndroid.content.Context,
                         src: string,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         shrunkImageHeight: number,
                         options: string
                     ): void;
                     function getColorPalette(
                         image: globalAndroid.graphics.Bitmap,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         shrunkImageHeight: number,
                         colorsFilterDistanceThreshold: number
                     ): void;
                     function getJSONDocumentCornersSync(bitmap: globalAndroid.graphics.Bitmap, shrunkImageHeight: number, imageRotation: number, scale: number, options: string): string;
-                    function cropDocument(bitmap: globalAndroid.graphics.Bitmap, quads: string, callback: com.akylas.documentscanner.utils.FunctionCallback, transforms: string): void;
+                    function cropDocument(bitmap: globalAndroid.graphics.Bitmap, quads: string, callback: com.itechroar.dastavezscanner.utils.FunctionCallback, transforms: string): void;
                     function getJSONDocumentCorners(
                         image: globalAndroid.graphics.Bitmap,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         shrunkImageHeight: number,
                         imageRotation: number,
                         scale: number
                     ): void;
                     function generateQRCodeSVGSync(text: string, format: string, sizeHint: number): string;
-                    function generateQRCode(text: string, format: string, width: number, height: number, callback: com.akylas.documentscanner.utils.FunctionCallback): void;
+                    function generateQRCode(text: string, format: string, width: number, height: number, callback: com.itechroar.dastavezscanner.utils.FunctionCallback): void;
                     function ocrDocumentSync(
                         this_: globalAndroid.graphics.Bitmap,
-                        bitmap: com.akylas.documentscanner.utils.FunctionCallback,
+                        bitmap: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         callback: string,
-                        options: com.akylas.documentscanner.CustomImageAnalysisCallback.FunctionCallbackProgress
+                        options: com.itechroar.dastavezscanner.CustomImageAnalysisCallback.FunctionCallbackProgress
                     ): void;
                     function getColorPalette(
                         image: globalAndroid.graphics.Bitmap,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         shrunkImageHeight: number,
                         colorsFilterDistanceThreshold: number,
                         nbColors: number,
@@ -471,10 +471,10 @@ declare namespace com {
                         context: globalAndroid.content.Context,
                         src: string,
                         processes: string,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         options: string
                     ): void;
-                    function ocrDocumentSync(bitmap: globalAndroid.graphics.Bitmap, callback: com.akylas.documentscanner.utils.FunctionCallback): void;
+                    function ocrDocumentSync(bitmap: globalAndroid.graphics.Bitmap, callback: com.itechroar.dastavezscanner.utils.FunctionCallback): void;
                     function getColorPaletteSync(
                         bitmap: globalAndroid.graphics.Bitmap,
                         shrunkImageHeight: number,
@@ -482,33 +482,33 @@ declare namespace com {
                         nbColors: number,
                         colorPalette: number
                     ): string;
-                    function ocrDocumentFromFile(context: globalAndroid.content.Context, src: string, callback: com.akylas.documentscanner.utils.FunctionCallback, options: string): void;
+                    function ocrDocumentFromFile(context: globalAndroid.content.Context, src: string, callback: com.itechroar.dastavezscanner.utils.FunctionCallback, options: string): void;
                     function getJSONDocumentCorners(
                         image: globalAndroid.graphics.Bitmap,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         shrunkImageHeight: number,
                         imageRotation: number
                     ): void;
                     function getJSONDocumentCornersFromFile(
                         context: globalAndroid.content.Context,
                         src: string,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         shrunkImageHeight: number,
                         options: string
                     ): void;
                     function cropDocument(
                         bitmap: globalAndroid.graphics.Bitmap,
                         quads: string,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         transforms: string,
                         saveInFolder: string
                     ): void;
-                    function readQRCode(bitmap: globalAndroid.graphics.Bitmap, callback: com.akylas.documentscanner.utils.FunctionCallback, options: string): void;
-                    function getColorPalette(image: globalAndroid.graphics.Bitmap, callback: com.akylas.documentscanner.utils.FunctionCallback, shrunkImageHeight: number): void;
+                    function readQRCode(bitmap: globalAndroid.graphics.Bitmap, callback: com.itechroar.dastavezscanner.utils.FunctionCallback, options: string): void;
+                    function getColorPalette(image: globalAndroid.graphics.Bitmap, callback: com.itechroar.dastavezscanner.utils.FunctionCallback, shrunkImageHeight: number): void;
                     function getColorPaletteFromFile(
                         context: globalAndroid.content.Context,
                         src: string,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         shrunkImageHeight: number,
                         colorsFilterDistanceThreshold: number,
                         nbColors: number,
@@ -518,46 +518,46 @@ declare namespace com {
                     function cropDocument(
                         bitmap: globalAndroid.graphics.Bitmap,
                         quads: string,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         transforms: string,
                         saveInFolder: string,
                         fileName: string,
                         compressFormat: string
                     ): void;
-                    function cropDocument(bitmap: globalAndroid.graphics.Bitmap, quads: string, callback: com.akylas.documentscanner.utils.FunctionCallback): void;
+                    function cropDocument(bitmap: globalAndroid.graphics.Bitmap, quads: string, callback: com.itechroar.dastavezscanner.utils.FunctionCallback): void;
                     function cropDocumentSync(bitmap: globalAndroid.graphics.Bitmap, quads: string, saveInFolder: string, fileName: string): any;
                     function getJSONDocumentCornersSync(bitmap: globalAndroid.graphics.Bitmap, shrunkImageHeight: number, imageRotation: number): string;
                     function getColorPalette(
                         image: globalAndroid.graphics.Bitmap,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         shrunkImageHeight: number,
                         colorsFilterDistanceThreshold: number,
                         nbColors: number
                     ): void;
                     function pointsFromJSONString(str: string): java.util.List<java.util.List<globalAndroid.graphics.Point>>;
-                    function generateQRCode(text: string, format: string, width: number, height: number, callback: com.akylas.documentscanner.utils.FunctionCallback, options: string): void;
+                    function generateQRCode(text: string, format: string, width: number, height: number, callback: com.itechroar.dastavezscanner.utils.FunctionCallback, options: string): void;
                     function getColorPaletteFromFile(
                         context: globalAndroid.content.Context,
                         src: string,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         shrunkImageHeight: number,
                         colorsFilterDistanceThreshold: number,
                         options: string
                     ): void;
-                    function readQRCodeFromFile(context: globalAndroid.content.Context, src: string, callback: com.akylas.documentscanner.utils.FunctionCallback): void;
-                    function readQRCode(bitmap: globalAndroid.graphics.Bitmap, callback: com.akylas.documentscanner.utils.FunctionCallback): void;
+                    function readQRCodeFromFile(context: globalAndroid.content.Context, src: string, callback: com.itechroar.dastavezscanner.utils.FunctionCallback): void;
+                    function readQRCode(bitmap: globalAndroid.graphics.Bitmap, callback: com.itechroar.dastavezscanner.utils.FunctionCallback): void;
                     function getColorPaletteSync(bitmap: globalAndroid.graphics.Bitmap): string;
                     function getJSONDocumentCornersSync(bitmap: globalAndroid.graphics.Bitmap, shrunkImageHeight: number, imageRotation: number, scale: number): string;
                     function getColorPaletteSync(bitmap: globalAndroid.graphics.Bitmap, shrunkImageHeight: number, colorsFilterDistanceThreshold: number): string;
                     function cropDocumentSync(bitmap: globalAndroid.graphics.Bitmap, quads: string, transforms: string, saveInFolder: string, fileName: string, compressFormat: string): any;
-                    function readQRCodeFromFile(context: globalAndroid.content.Context, src: string, callback: com.akylas.documentscanner.utils.FunctionCallback, options: string): void;
-                    function generateQRCodeSVG(text: string, format: string, sizeHint: number, callback: com.akylas.documentscanner.utils.FunctionCallback, options: string): void;
-                    function getJSONDocumentCorners(image: globalAndroid.graphics.Bitmap, callback: com.akylas.documentscanner.utils.FunctionCallback, shrunkImageHeight: number): void;
-                    function ocrDocumentFromFile(context: globalAndroid.content.Context, src: string, callback: com.akylas.documentscanner.utils.FunctionCallback): void;
+                    function readQRCodeFromFile(context: globalAndroid.content.Context, src: string, callback: com.itechroar.dastavezscanner.utils.FunctionCallback, options: string): void;
+                    function generateQRCodeSVG(text: string, format: string, sizeHint: number, callback: com.itechroar.dastavezscanner.utils.FunctionCallback, options: string): void;
+                    function getJSONDocumentCorners(image: globalAndroid.graphics.Bitmap, callback: com.itechroar.dastavezscanner.utils.FunctionCallback, shrunkImageHeight: number): void;
+                    function ocrDocumentFromFile(context: globalAndroid.content.Context, src: string, callback: com.itechroar.dastavezscanner.utils.FunctionCallback): void;
                     function cropDocument(
                         bitmap: globalAndroid.graphics.Bitmap,
                         quads: string,
-                        callback: com.akylas.documentscanner.utils.FunctionCallback,
+                        callback: com.itechroar.dastavezscanner.utils.FunctionCallback,
                         transforms: string,
                         saveInFolder: string,
                         fileName: string,
@@ -566,34 +566,34 @@ declare namespace com {
                     ): void;
                 }
                 export class FunctionCallbackProgress extends java.lang.Object {
-                    public static class: java.lang.Class<com.akylas.documentscanner.CustomImageAnalysisCallback.FunctionCallbackProgress>;
+                    public static class: java.lang.Class<com.itechroar.dastavezscanner.CustomImageAnalysisCallback.FunctionCallbackProgress>;
                     /**
-                     * Constructs a new instance of the com.akylas.documentscanner.CustomImageAnalysisCallback$FunctionCallbackProgress interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
+                     * Constructs a new instance of the com.itechroar.dastavezscanner.CustomImageAnalysisCallback$FunctionCallbackProgress interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
                      */
                     public constructor(implementation: { onProgress(param0: number): void });
                     public constructor();
                     public onProgress(param0: number): void;
                 }
                 export class OnQRCode extends java.lang.Object {
-                    public static class: java.lang.Class<com.akylas.documentscanner.CustomImageAnalysisCallback.OnQRCode>;
+                    public static class: java.lang.Class<com.itechroar.dastavezscanner.CustomImageAnalysisCallback.OnQRCode>;
                     /**
-                     * Constructs a new instance of the com.akylas.documentscanner.CustomImageAnalysisCallback$OnQRCode interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
+                     * Constructs a new instance of the com.itechroar.dastavezscanner.CustomImageAnalysisCallback$OnQRCode interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
                      */
                     public constructor(implementation: { onQRCodes(param0: string): void });
                     public constructor();
                     public onQRCodes(param0: string): void;
                 }
                 export class OnTestBitmap extends java.lang.Object {
-                    public static class: java.lang.Class<com.akylas.documentscanner.CustomImageAnalysisCallback.OnTestBitmap>;
+                    public static class: java.lang.Class<com.itechroar.dastavezscanner.CustomImageAnalysisCallback.OnTestBitmap>;
                     /**
-                     * Constructs a new instance of the com.akylas.documentscanner.CustomImageAnalysisCallback$OnTestBitmap interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
+                     * Constructs a new instance of the com.itechroar.dastavezscanner.CustomImageAnalysisCallback$OnTestBitmap interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
                      */
                     public constructor(implementation: { onTestBitmap(param0: globalAndroid.graphics.Bitmap): void });
                     public constructor();
                     public onTestBitmap(param0: globalAndroid.graphics.Bitmap): void;
                 }
                 export class WhenMappings extends java.lang.Object {
-                    public static class: java.lang.Class<com.akylas.documentscanner.CustomImageAnalysisCallback.WhenMappings>;
+                    public static class: java.lang.Class<com.itechroar.dastavezscanner.CustomImageAnalysisCallback.WhenMappings>;
                 }
             }
         }
@@ -601,20 +601,20 @@ declare namespace com {
 }
 
 declare namespace com {
-    export namespace akylas {
-        export namespace documentscanner {
-            export class HashBiMap<K, V> extends com.akylas.documentscanner.AbstractBiMap<any, any> {
-                public static class: java.lang.Class<com.akylas.documentscanner.HashBiMap<any, any>>;
+    export namespace itechroar {
+        export namespace dastavezscanner {
+            export class HashBiMap<K, V> extends com.itechroar.dastavezscanner.AbstractBiMap<any, any> {
+                public static class: java.lang.Class<com.itechroar.dastavezscanner.HashBiMap<any, any>>;
                 public getValues(): java.util.Set<any>;
                 public forcePut(param0: any, param1: any): any;
                 public constructor(direct: java.util.Map<any, any>, reverse: java.util.Map<any, any>);
                 public constructor(capacity: number);
-                public getInverse(): com.akylas.documentscanner.MutableBiMap<any, any>;
+                public getInverse(): com.itechroar.dastavezscanner.MutableBiMap<any, any>;
                 public constructor();
             }
             export namespace HashBiMap {
                 export namespace Companion {
-                    function create(this_: java.util.Map<any, any>): com.akylas.documentscanner.HashBiMap<any, any>;
+                    function create(this_: java.util.Map<any, any>): com.itechroar.dastavezscanner.HashBiMap<any, any>;
                 }
             }
         }
@@ -622,10 +622,10 @@ declare namespace com {
 }
 
 declare namespace com {
-    export namespace akylas {
-        export namespace documentscanner {
+    export namespace itechroar {
+        export namespace dastavezscanner {
             export class MaxSizeHashMap<K, V> extends java.util.LinkedHashMap<any, any> {
-                public static class: java.lang.Class<com.akylas.documentscanner.MaxSizeHashMap<any, any>>;
+                public static class: java.lang.Class<com.itechroar.dastavezscanner.MaxSizeHashMap<any, any>>;
                 public getKeys(): java.util.Set<any>;
                 public static copyOf(map: java.util.Map<any, any>): java.util.Map<any, any>;
                 public get(param0: any): any;
@@ -670,19 +670,19 @@ declare namespace com {
 }
 
 declare namespace com {
-    export namespace akylas {
-        export namespace documentscanner {
+    export namespace itechroar {
+        export namespace dastavezscanner {
             export class MutableBiMap<K, V> extends java.lang.Object {
-                public static class: java.lang.Class<com.akylas.documentscanner.MutableBiMap<any, any>>;
+                public static class: java.lang.Class<com.itechroar.dastavezscanner.MutableBiMap<any, any>>;
                 /**
-                 * Constructs a new instance of the com.akylas.documentscanner.MutableBiMap<any,any> interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
+                 * Constructs a new instance of the com.itechroar.dastavezscanner.MutableBiMap<any,any> interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
                  */
                 public constructor(implementation: {
                     getValues(): java.util.Set<V>;
-                    getInverse(): com.akylas.documentscanner.MutableBiMap<V, K>;
+                    getInverse(): com.itechroar.dastavezscanner.MutableBiMap<V, K>;
                     forcePut(param0: K, param1: V): V;
                     getValues(): java.util.Set<V>;
-                    getInverse(): com.akylas.documentscanner.BiMap<V, K>;
+                    getInverse(): com.itechroar.dastavezscanner.BiMap<V, K>;
                     size(): number;
                     isEmpty(): boolean;
                     containsKey(param0: any): boolean;
@@ -852,7 +852,7 @@ declare namespace com {
                 public keySet(): java.util.Set<K>;
                 public containsKey(param0: any): boolean;
                 public replace(key: K, oldValue: V, newValue: V): boolean;
-                public getInverse(): com.akylas.documentscanner.MutableBiMap<V, K>;
+                public getInverse(): com.itechroar.dastavezscanner.MutableBiMap<V, K>;
                 public put(param0: K, param1: V): V;
                 public computeIfAbsent(key: K, mappingFunction: any /* any*/): V;
                 public static ofEntries(entries: androidNative.Array<java.util.Map.Entry<any, any>>): java.util.Map<any, any>;
@@ -861,7 +861,7 @@ declare namespace com {
                 public replaceAll(function_: any /* any<any,any,any>*/): void;
                 public static entry(k: any, v: any): java.util.Map.Entry<any, any>;
                 public hashCode(): number;
-                public getInverse(): com.akylas.documentscanner.BiMap<V, K>;
+                public getInverse(): com.itechroar.dastavezscanner.BiMap<V, K>;
                 public clear(): void;
                 public equals(param0: any): boolean;
                 public remove(key: any, value: any): boolean;
@@ -881,26 +881,26 @@ declare namespace com {
 }
 
 declare namespace com {
-    export namespace akylas {
-        export namespace documentscanner {
+    export namespace itechroar {
+        export namespace dastavezscanner {
             export class YuvByteBuffer extends java.lang.Object {
-                public static class: java.lang.Class<com.akylas.documentscanner.YuvByteBuffer>;
+                public static class: java.lang.Class<com.itechroar.dastavezscanner.YuvByteBuffer>;
                 public getType(): number;
                 public constructor(size: globalAndroid.media.Image, this_: java.nio.ByteBuffer);
                 public getBuffer(): java.nio.ByteBuffer;
             }
             export namespace YuvByteBuffer {
                 export class ImageWrapper extends java.lang.Object {
-                    public static class: java.lang.Class<com.akylas.documentscanner.YuvByteBuffer.ImageWrapper>;
-                    public getY(): com.akylas.documentscanner.YuvByteBuffer.PlaneWrapper;
+                    public static class: java.lang.Class<com.itechroar.dastavezscanner.YuvByteBuffer.ImageWrapper>;
+                    public getY(): com.itechroar.dastavezscanner.YuvByteBuffer.PlaneWrapper;
                     public getHeight(): number;
-                    public getU(): com.akylas.documentscanner.YuvByteBuffer.PlaneWrapper;
+                    public getU(): com.itechroar.dastavezscanner.YuvByteBuffer.PlaneWrapper;
                     public getWidth(): number;
                     public constructor(a: globalAndroid.media.Image);
-                    public getV(): com.akylas.documentscanner.YuvByteBuffer.PlaneWrapper;
+                    public getV(): com.itechroar.dastavezscanner.YuvByteBuffer.PlaneWrapper;
                 }
                 export class PlaneWrapper extends java.lang.Object {
-                    public static class: java.lang.Class<com.akylas.documentscanner.YuvByteBuffer.PlaneWrapper>;
+                    public static class: java.lang.Class<com.itechroar.dastavezscanner.YuvByteBuffer.PlaneWrapper>;
                     public getRowStride(): number;
                     public constructor(width: number, height: number, plane: globalAndroid.media.Image.Plane);
                     public getBuffer(): java.nio.ByteBuffer;
@@ -914,10 +914,10 @@ declare namespace com {
 }
 
 declare namespace com {
-    export namespace akylas {
-        export namespace documentscanner {
+    export namespace itechroar {
+        export namespace dastavezscanner {
             export class YuvToRgbConverter extends java.lang.Object {
-                public static class: java.lang.Class<com.akylas.documentscanner.YuvToRgbConverter>;
+                public static class: java.lang.Class<com.itechroar.dastavezscanner.YuvToRgbConverter>;
                 public destroy(): void;
                 public constructor(context: globalAndroid.content.Context);
                 public yuvToRgb(rgbaType: globalAndroid.media.Image, yuvBuffer: globalAndroid.graphics.Bitmap): void;
@@ -927,12 +927,12 @@ declare namespace com {
 }
 
 declare namespace com {
-    export namespace akylas {
-        export namespace documentscanner {
+    export namespace itechroar {
+        export namespace dastavezscanner {
             export class YuvType extends java.lang.Object implements java.lang.annotation.Annotation {
-                public static class: java.lang.Class<com.akylas.documentscanner.YuvType>;
+                public static class: java.lang.Class<com.itechroar.dastavezscanner.YuvType>;
                 /**
-                 * Constructs a new instance of the com.akylas.documentscanner.YuvType interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
+                 * Constructs a new instance of the com.itechroar.dastavezscanner.YuvType interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
                  */
                 public constructor(implementation: { equals(param0: any): boolean; hashCode(): number; toString(): string; annotationType(): java.lang.Class<any> });
                 public constructor();
@@ -946,11 +946,11 @@ declare namespace com {
 }
 
 declare namespace com {
-    export namespace akylas {
-        export namespace documentscanner {
+    export namespace itechroar {
+        export namespace dastavezscanner {
             export namespace utils {
                 export class FileUtils extends java.lang.Object {
-                    public static class: java.lang.Class<com.akylas.documentscanner.utils.FileUtils>;
+                    public static class: java.lang.Class<com.itechroar.dastavezscanner.utils.FileUtils>;
                     public constructor();
                 }
                 export namespace FileUtils {
@@ -965,13 +965,13 @@ declare namespace com {
 }
 
 declare namespace com {
-    export namespace akylas {
-        export namespace documentscanner {
+    export namespace itechroar {
+        export namespace dastavezscanner {
             export namespace utils {
                 export class FunctionCallback extends java.lang.Object {
-                    public static class: java.lang.Class<com.akylas.documentscanner.utils.FunctionCallback>;
+                    public static class: java.lang.Class<com.itechroar.dastavezscanner.utils.FunctionCallback>;
                     /**
-                     * Constructs a new instance of the com.akylas.documentscanner.utils.FunctionCallback interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
+                     * Constructs a new instance of the com.itechroar.dastavezscanner.utils.FunctionCallback interface with the provided implementation. An empty constructor exists calling super() when extending the interface class.
                      */
                     public constructor(implementation: { onResult(param0: java.lang.Exception, param1: any): void });
                     public constructor();
@@ -983,11 +983,11 @@ declare namespace com {
 }
 
 declare namespace com {
-    export namespace akylas {
-        export namespace documentscanner {
+    export namespace itechroar {
+        export namespace dastavezscanner {
             export namespace utils {
                 export class ImageUtil extends java.lang.Object {
-                    public static class: java.lang.Class<com.akylas.documentscanner.utils.ImageUtil>;
+                    public static class: java.lang.Class<com.itechroar.dastavezscanner.utils.ImageUtil>;
                     public constructor();
                 }
                 export namespace ImageUtil {
@@ -998,18 +998,18 @@ declare namespace com {
                         function readBitmapFromFile(
                             resolver: globalAndroid.content.Context,
                             matrix: string,
-                            rotationAngle: com.akylas.documentscanner.utils.ImageUtil.LoadImageOptions,
+                            rotationAngle: com.itechroar.dastavezscanner.utils.ImageUtil.LoadImageOptions,
                             opts: any
                         ): globalAndroid.graphics.Bitmap;
                         function calculateInSampleSize(halfWidth: number, totalPixels: number, totalReqPixelsCap: number, reqWidth: number): number;
-                        function getImageSize(context: globalAndroid.content.Context, src: string, callback: com.akylas.documentscanner.utils.FunctionCallback): void;
+                        function getImageSize(context: globalAndroid.content.Context, src: string, callback: com.itechroar.dastavezscanner.utils.FunctionCallback): void;
                         function getFileName(result: globalAndroid.content.Context, this_: globalAndroid.net.Uri): string;
                         function getTargetFormat(format: string): globalAndroid.graphics.Bitmap.CompressFormat;
                         function saveBitmapToGallery(e: globalAndroid.content.Context, values: globalAndroid.graphics.Bitmap, url: string, cr: number, this_: string): void;
                         function readBitmapFromFile(context: globalAndroid.content.Context, src: string, opts: string): globalAndroid.graphics.Bitmap;
                     }
                     export class ImageAssetOptions extends java.lang.Object {
-                        public static class: java.lang.Class<com.akylas.documentscanner.utils.ImageUtil.ImageAssetOptions>;
+                        public static class: java.lang.Class<com.itechroar.dastavezscanner.utils.ImageUtil.ImageAssetOptions>;
                         public getAutoRotate(): boolean;
                         public constructor(sourceSize: any);
                         public getAutoScaleFactor(): boolean;
@@ -1019,12 +1019,12 @@ declare namespace com {
                         public setAutoRotate(a: boolean): void;
                         public getKeepAspectRatio(): boolean;
                         public getHeight(): number;
-                        public constructor(sourceSize: any, options: com.akylas.documentscanner.utils.ImageUtil.LoadImageOptions);
+                        public constructor(sourceSize: any, options: com.itechroar.dastavezscanner.utils.ImageUtil.LoadImageOptions);
                         public setKeepAspectRatio(a: boolean): void;
                         public setAutoScaleFactor(a: boolean): void;
                     }
                     export class ImageNotFoundException extends java.lang.Exception {
-                        public static class: java.lang.Class<com.akylas.documentscanner.utils.ImageUtil.ImageNotFoundException>;
+                        public static class: java.lang.Class<com.itechroar.dastavezscanner.utils.ImageUtil.ImageNotFoundException>;
                         public constructor();
                         public constructor(src: string);
                         public constructor(message: string, cause: java.lang.Throwable, enableSuppression: boolean, writableStackTrace: boolean);
@@ -1032,7 +1032,7 @@ declare namespace com {
                         public constructor(cause: java.lang.Throwable);
                     }
                     export class LoadImageOptions extends java.lang.Object {
-                        public static class: java.lang.Class<com.akylas.documentscanner.utils.ImageUtil.LoadImageOptions>;
+                        public static class: java.lang.Class<com.itechroar.dastavezscanner.utils.ImageUtil.LoadImageOptions>;
                         public setMaxWidth(a: number): void;
                         public getResizeThreshold(): number;
                         public setSourceHeight(a: number): void;
@@ -1066,30 +1066,30 @@ declare namespace com {
 }
 
 declare namespace com {
-    export namespace akylas {
-        export namespace documentscanner {
+    export namespace itechroar {
+        export namespace dastavezscanner {
             export namespace utils {
                 export class PDFUtils extends java.lang.Object {
-                    public static class: java.lang.Class<com.akylas.documentscanner.utils.PDFUtils>;
+                    public static class: java.lang.Class<com.itechroar.dastavezscanner.utils.PDFUtils>;
                     public static BLACK_WHITE_COLOR_MATRIX: string; // "[0.2126,0.7152,0.0722,0,0,0.2126,0.7152,0.0722,0,0,0.2126,0.7152,0.0722,0,0,0,0,0,1,0]"
                     public constructor();
                 }
                 export namespace PDFUtils {
                     export namespace Companion {
                         function printPDF(printManager: globalAndroid.content.Context, this_: string, context: string): void;
-                        function importPdfToTempImages(context: globalAndroid.content.Context, src: string, callback: com.akylas.documentscanner.utils.FunctionCallback, options: string): void;
+                        function importPdfToTempImages(context: globalAndroid.content.Context, src: string, callback: com.itechroar.dastavezscanner.utils.FunctionCallback, options: string): void;
                         function generatePDFASync(
                             context: globalAndroid.content.Context,
                             destFolder: string,
                             fileName: string,
                             options: string,
-                            callback: com.akylas.documentscanner.utils.FunctionCallback
+                            callback: com.itechroar.dastavezscanner.utils.FunctionCallback
                         ): void;
                         function generatePDF(page: globalAndroid.content.Context, imageRotation: string, imageSrc: string, imageWidth: string): string;
                         function compressPDF(imageBytes: string, imgBytes: string, imgRef: number, stream: number): void;
                     }
                     export class PDFLoadImageOptions extends java.lang.Object {
-                        public static class: java.lang.Class<com.akylas.documentscanner.utils.PDFUtils.PDFLoadImageOptions>;
+                        public static class: java.lang.Class<com.itechroar.dastavezscanner.utils.PDFUtils.PDFLoadImageOptions>;
                         public constructor();
                         public getImageSizeThreshold(): number;
                         public getImageScale(): number;
@@ -1099,7 +1099,7 @@ declare namespace com {
                         public setImageSizeThreshold(a: number): void;
                     }
                     export class PDFPrintDocumentAdapter extends java.lang.Object {
-                        public static class: java.lang.Class<com.akylas.documentscanner.utils.PDFUtils.PDFPrintDocumentAdapter>;
+                        public static class: java.lang.Class<com.itechroar.dastavezscanner.utils.PDFUtils.PDFPrintDocumentAdapter>;
                         public onWrite(inputStream: androidNative.Array<any>, outputStream: globalAndroid.os.ParcelFileDescriptor, buffer: globalAndroid.os.CancellationSignal, bytesRead: any): void;
                         public constructor();
                         public onLayout(oldAttributes: any, newAttributes: any, cancellationSignal: globalAndroid.os.CancellationSignal, callback: any, extras: globalAndroid.os.Bundle): void;
@@ -1112,10 +1112,10 @@ declare namespace com {
 }
 
 //Generics information:
-//com.akylas.documentscanner.AbstractBiMap:2
-//com.akylas.documentscanner.AbstractBiMap.BiMapSet:1
-//com.akylas.documentscanner.AbstractBiMap.BiMapSetIterator:1
-//com.akylas.documentscanner.BiMap:2
-//com.akylas.documentscanner.HashBiMap:2
-//com.akylas.documentscanner.MaxSizeHashMap:2
-//com.akylas.documentscanner.MutableBiMap:2
+//com.itechroar.dastavezscanner.AbstractBiMap:2
+//com.itechroar.dastavezscanner.AbstractBiMap.BiMapSet:1
+//com.itechroar.dastavezscanner.AbstractBiMap.BiMapSetIterator:1
+//com.itechroar.dastavezscanner.BiMap:2
+//com.itechroar.dastavezscanner.HashBiMap:2
+//com.itechroar.dastavezscanner.MaxSizeHashMap:2
+//com.itechroar.dastavezscanner.MutableBiMap:2

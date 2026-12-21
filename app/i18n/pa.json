@@ -1,10 +1,10 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "OSS ਕਾਰਡ ਵਾਲੇਟ"
+            "name": "Dastavez Wallet"
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
             "name": "Dastavez Scanner"
         }

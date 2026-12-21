@@ -16,10 +16,10 @@ import {
 import { CropView } from './CropView';
 import { wrapNativeException } from '@nativescript/core/utils';
 
-function androidFunctionCallbackPromise<T>(onCallback: (calback: com.akylas.documentscanner.utils.FunctionCallback) => void, transformer = (v) => v, errorHandler = (e) => wrapNativeException(e)) {
+function androidFunctionCallbackPromise<T>(onCallback: (calback: com.itechroar.dastavezscanner.utils.FunctionCallback) => void, transformer = (v) => v, errorHandler = (e) => wrapNativeException(e)) {
     return new Promise<T>((resolve, reject) => {
         onCallback(
-            new com.akylas.documentscanner.utils.FunctionCallback({
+            new com.itechroar.dastavezscanner.utils.FunctionCallback({
                 onResult(e, result) {
                     if (e) {
                         reject(errorHandler(e));
@@ -38,18 +38,18 @@ function androidFunctionCallbackPromise<T>(onCallback: (calback: com.akylas.docu
 
 export async function cropDocument(editingImage: ImageSource, quads, transforms = '') {
     return androidFunctionCallbackPromise<any[]>((callback) => {
-        com.akylas.documentscanner.CustomImageAnalysisCallback.Companion.cropDocument(editingImage.android, JSON.stringify(quads), callback, transforms);
+        com.itechroar.dastavezscanner.CustomImageAnalysisCallback.Companion.cropDocument(editingImage.android, JSON.stringify(quads), callback, transforms);
     });
 }
 export async function cropDocumentFromFile(src: string, quads, options: CropOptions = {}) {
     return androidFunctionCallbackPromise<CropResult[]>((callback) => {
-        com.akylas.documentscanner.CustomImageAnalysisCallback.Companion.cropDocumentFromFile(Utils.android.getApplicationContext(), src, JSON.stringify(quads), callback, JSON.stringify(options));
+        com.itechroar.dastavezscanner.CustomImageAnalysisCallback.Companion.cropDocumentFromFile(Utils.android.getApplicationContext(), src, JSON.stringify(quads), callback, JSON.stringify(options));
     }, JSON.parse);
 }
 export async function getJSONDocumentCorners(editingImage: ImageSource, resizeThreshold = 300, imageRotation = 0) {
     return androidFunctionCallbackPromise<Quads>(
         (callback) => {
-            com.akylas.documentscanner.CustomImageAnalysisCallback.Companion.getJSONDocumentCorners(editingImage.android, callback, resizeThreshold, imageRotation);
+            com.itechroar.dastavezscanner.CustomImageAnalysisCallback.Companion.getJSONDocumentCorners(editingImage.android, callback, resizeThreshold, imageRotation);
         },
         (r) => (r ? JSON.parse(r) : [])
     );
@@ -57,7 +57,7 @@ export async function getJSONDocumentCorners(editingImage: ImageSource, resizeTh
 export async function getJSONDocumentCornersFromFile(src: string, options: CornersOptions = {}) {
     return androidFunctionCallbackPromise<Quads>(
         (callback) => {
-            com.akylas.documentscanner.CustomImageAnalysisCallback.Companion.getJSONDocumentCornersFromFile(Utils.android.getApplicationContext(), src, callback, JSON.stringify(options));
+            com.itechroar.dastavezscanner.CustomImageAnalysisCallback.Companion.getJSONDocumentCornersFromFile(Utils.android.getApplicationContext(), src, callback, JSON.stringify(options));
         },
         (r) => (r ? JSON.parse(r) : [])
     );
@@ -65,7 +65,7 @@ export async function getJSONDocumentCornersFromFile(src: string, options: Corne
 export async function processFromFile(src: string, processes: any[], options: LoadImageOptions = {}) {
     return androidFunctionCallbackPromise<any[]>(
         (callback) => {
-            com.akylas.documentscanner.CustomImageAnalysisCallback.Companion.processFromFile(Utils.android.getApplicationContext(), src, JSON.stringify(processes), callback, JSON.stringify(options));
+            com.itechroar.dastavezscanner.CustomImageAnalysisCallback.Companion.processFromFile(Utils.android.getApplicationContext(), src, JSON.stringify(processes), callback, JSON.stringify(options));
         },
         (r) => (r ? JSON.parse(r) : [])
     );
@@ -74,7 +74,7 @@ export async function processFromFile(src: string, processes: any[], options: Lo
 export async function getColorPalette(editingImage: ImageSource, options: Partial<GenerateColorOptions> = { resizeThreshold: 100, colorsFilterDistanceThreshold: 20, nbColors: 5, colorPalette: 2 }) {
     return androidFunctionCallbackPromise<Quads>(
         (callback) => {
-            com.akylas.documentscanner.CustomImageAnalysisCallback.Companion.getColorPalette(
+            com.itechroar.dastavezscanner.CustomImageAnalysisCallback.Companion.getColorPalette(
                 editingImage['android'] || editingImage,
                 callback,
                 options.resizeThreshold,
@@ -93,7 +93,7 @@ export async function getColorPaletteFromFile(
 ) {
     return androidFunctionCallbackPromise<Quads>(
         (callback) => {
-            com.akylas.documentscanner.CustomImageAnalysisCallback.Companion.getColorPaletteFromFile(
+            com.itechroar.dastavezscanner.CustomImageAnalysisCallback.Companion.getColorPaletteFromFile(
                 Utils.android.getApplicationContext(),
                 src,
                 callback,
@@ -110,12 +110,12 @@ export async function getColorPaletteFromFile(
 export async function ocrDocument(editingImage: ImageSource, options?: Partial<DetectOptions>, onProgress?: (progress: number) => void) {
     return androidFunctionCallbackPromise<OCRData>(
         (callback) => {
-            com.akylas.documentscanner.CustomImageAnalysisCallback.Companion.ocrDocument(
+            com.itechroar.dastavezscanner.CustomImageAnalysisCallback.Companion.ocrDocument(
                 editingImage.android,
                 callback,
                 options ? JSON.stringify(options) : '',
                 onProgress
-                    ? new com.akylas.documentscanner.CustomImageAnalysisCallback.FunctionCallbackProgress({
+                    ? new com.itechroar.dastavezscanner.CustomImageAnalysisCallback.FunctionCallbackProgress({
                           onProgress
                       })
                     : undefined
@@ -127,13 +127,13 @@ export async function ocrDocument(editingImage: ImageSource, options?: Partial<D
 export async function ocrDocumentFromFile(src: string, options?: Partial<DetectOptions>, onProgress?: (progress: number) => void) {
     return androidFunctionCallbackPromise<OCRData>(
         (callback) => {
-            com.akylas.documentscanner.CustomImageAnalysisCallback.Companion.ocrDocumentFromFile(
+            com.itechroar.dastavezscanner.CustomImageAnalysisCallback.Companion.ocrDocumentFromFile(
                 Utils.android.getApplicationContext(),
                 src,
                 callback,
                 options ? JSON.stringify(options) : '',
                 onProgress
-                    ? new com.akylas.documentscanner.CustomImageAnalysisCallback.FunctionCallbackProgress({
+                    ? new com.itechroar.dastavezscanner.CustomImageAnalysisCallback.FunctionCallbackProgress({
                           onProgress
                       })
                     : undefined
@@ -146,7 +146,7 @@ export async function ocrDocumentFromFile(src: string, options?: Partial<DetectO
 export async function detectQRCode(editingImage: ImageSource | android.graphics.Bitmap, options?: Partial<DetectQRCodeOptions>) {
     return androidFunctionCallbackPromise<QRCodeData>(
         (callback) => {
-            com.akylas.documentscanner.CustomImageAnalysisCallback.Companion.readQRCode(editingImage['android'] || editingImage, callback, options ? JSON.stringify(options) : '');
+            com.itechroar.dastavezscanner.CustomImageAnalysisCallback.Companion.readQRCode(editingImage['android'] || editingImage, callback, options ? JSON.stringify(options) : '');
         },
         (r) => (r ? JSON.parse(r) : null)
     );
@@ -155,7 +155,7 @@ export async function detectQRCode(editingImage: ImageSource | android.graphics.
 export async function detectQRCodeFromFile(src: string, options: Partial<DetectQRCodeOptions> = {}) {
     return androidFunctionCallbackPromise<QRCodeData>(
         (callback) => {
-            com.akylas.documentscanner.CustomImageAnalysisCallback.Companion.readQRCodeFromFile(Utils.android.getApplicationContext(), src, callback, JSON.stringify(options));
+            com.itechroar.dastavezscanner.CustomImageAnalysisCallback.Companion.readQRCodeFromFile(Utils.android.getApplicationContext(), src, callback, JSON.stringify(options));
         },
         (r) => (r ? JSON.parse(r) : null)
     );
@@ -164,7 +164,7 @@ export async function detectQRCodeFromFile(src: string, options: Partial<DetectQ
 export async function generateQRCodeImage(text: string, format: string, width: number, height: number, options?: Partial<GenerateQRCodeOptions>) {
     return androidFunctionCallbackPromise<ImageSource>(
         (callback) => {
-            com.akylas.documentscanner.CustomImageAnalysisCallback.Companion.generateQRCode(text, format, width, height, callback, options ? JSON.stringify(options) : '');
+            com.itechroar.dastavezscanner.CustomImageAnalysisCallback.Companion.generateQRCode(text, format, width, height, callback, options ? JSON.stringify(options) : '');
         },
         (r) => (r ? new ImageSource(r) : null)
     );
@@ -173,17 +173,17 @@ export async function generateQRCodeImage(text: string, format: string, width: n
 export async function getSVGFromQRCode(text: string, format: string, hintSize: number, options?: Partial<GenerateQRCodeOptions>) {
     return androidFunctionCallbackPromise<string>(
         (callback) => {
-            com.akylas.documentscanner.CustomImageAnalysisCallback.Companion.generateQRCodeSVG(text, format, hintSize, callback, options ? JSON.stringify(options) : '');
+            com.itechroar.dastavezscanner.CustomImageAnalysisCallback.Companion.generateQRCodeSVG(text, format, hintSize, callback, options ? JSON.stringify(options) : '');
         },
         (r) => (r?.length ? r : undefined)
     );
 }
 export function getSVGFromQRCodeSync(text: string, format: string, hintSize: number, options?: Partial<GenerateQRCodeOptions>) {
-    return com.akylas.documentscanner.CustomImageAnalysisCallback.Companion.generateQRCodeSVGSync(text, format, hintSize, options ? JSON.stringify(options) : '');
+    return com.itechroar.dastavezscanner.CustomImageAnalysisCallback.Companion.generateQRCodeSVGSync(text, format, hintSize, options ? JSON.stringify(options) : '');
 }
 
 export function createAutoScanHandler(cropView: CropView, block: (result) => void): any {
-    const AutoScanHandler = com.akylas.documentscanner.AutoScanHandler;
+    const AutoScanHandler = com.itechroar.dastavezscanner.AutoScanHandler;
     return new AutoScanHandler(
         Utils.android.getApplicationContext(),
         cropView.nativeViewProtected,
@@ -195,7 +195,7 @@ export function createAutoScanHandler(cropView: CropView, block: (result) => voi
 
 export function createQRCodeCallback(onQRCodes): any {
     return onQRCodes
-        ? new com.akylas.documentscanner.CustomImageAnalysisCallback.OnQRCode({
+        ? new com.itechroar.dastavezscanner.CustomImageAnalysisCallback.OnQRCode({
               onQRCodes
           })
         : null;
@@ -203,18 +203,18 @@ export function createQRCodeCallback(onQRCodes): any {
 
 export async function importPdfToTempImages(pdfPath: string, options?: Partial<PDFImportOptions>) {
     return androidFunctionCallbackPromise<string[]>((callback) => {
-        com.akylas.documentscanner.utils.PDFUtils.Companion.importPdfToTempImages(Utils.android.getApplicationContext(), pdfPath, callback, options ? JSON.stringify(options) : '');
+        com.itechroar.dastavezscanner.utils.PDFUtils.Companion.importPdfToTempImages(Utils.android.getApplicationContext(), pdfPath, callback, options ? JSON.stringify(options) : '');
     }, JSON.parse);
 }
 
 export function printPDF(filePath: string, name: string) {
     const context = Utils.android.getCurrentActivity();
-    com.akylas.documentscanner.utils.PDFUtils.Companion.printPDF(context, filePath, name);
+    com.itechroar.dastavezscanner.utils.PDFUtils.Companion.printPDF(context, filePath, name);
 }
 
 export async function getFileName(src: string) {
     return androidFunctionCallbackPromise<string>((callback) => {
-        com.akylas.documentscanner.utils.ImageUtil.Companion.getFileName(Utils.android.getApplicationContext(), src, callback);
+        com.itechroar.dastavezscanner.utils.ImageUtil.Companion.getFileName(Utils.android.getApplicationContext(), src, callback);
     });
 }
 
@@ -222,7 +222,7 @@ export function generatePDFASync(destFolder: string, fileName: string, options: 
     return androidFunctionCallbackPromise<string>(
         (callback) => {
             // DEV_LOG && console.log('generatePDFASync', destFolder, fileName, options);
-            com.akylas.documentscanner.utils.PDFUtils.Companion.generatePDFASync(Utils.android.getApplicationContext(), destFolder, fileName, options, callback);
+            com.itechroar.dastavezscanner.utils.PDFUtils.Companion.generatePDFASync(Utils.android.getApplicationContext(), destFolder, fileName, options, callback);
         },
         (r) => r,
         errorHandler
@@ -232,7 +232,7 @@ export function generatePDFASync(destFolder: string, fileName: string, options: 
 export async function getImageSize(imagePath: string) {
     return androidFunctionCallbackPromise<{ width: number; height: number; rotation: number }>(
         (callback) => {
-            com.akylas.documentscanner.utils.ImageUtil.Companion.getImageSize(Utils.android.getApplicationContext(), imagePath, callback);
+            com.itechroar.dastavezscanner.utils.ImageUtil.Companion.getImageSize(Utils.android.getApplicationContext(), imagePath, callback);
         },
         (r) => ({ width: r[0], height: r[1], rotation: r[2] })
     );

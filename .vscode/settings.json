@@ -139,20 +139,20 @@
         "illegal-attribute-character": "ignore"
     },
     "C_Cpp.errorSquiggles": "disabled",
-    "terminal.integrated.defaultProfile.linux": "documentscanner",
-    "terminal.integrated.defaultProfile.osx": "documentscanner",
+    "terminal.integrated.defaultProfile.linux": "dastavezscanner",
+    "terminal.integrated.defaultProfile.osx": "dastavezscanner",
     "terminal.integrated.profiles.linux": {
         "fish": null,
-        "documentscanner": {
+        "dastavezscanner": {
             "env": {
-                "ZSH_DOTENV_FILE": ".env.documentscanner"
+                "ZSH_DOTENV_FILE": ".env.dastavezscanner"
             },
             "path": "zsh",
             "args": ["-l"]
         },
-        "cardwallet": {
+        "dastavezwallet": {
             "env": {
-                "ZSH_DOTENV_FILE": ".env.cardwallet"
+                "ZSH_DOTENV_FILE": ".env.dastavezwallet"
             },
             "path": "zsh",
             "args": ["-l"]
@@ -160,16 +160,16 @@
     },
     "terminal.integrated.profiles.osx": {
         "fish": null,
-        "documentscanner": {
+        "dastavezscanner": {
             "env": {
-                "ZSH_DOTENV_FILE": ".env.documentscanner"
+                "ZSH_DOTENV_FILE": ".env.dastavezscanner"
             },
             "path": "zsh",
             "args": ["-l"]
         },
-        "cardwallet": {
+        "dastavezwallet": {
             "env": {
-                "ZSH_DOTENV_FILE": ".env.cardwallet"
+                "ZSH_DOTENV_FILE": ".env.dastavezwallet"
             },
             "path": "zsh",
             "args": ["-l"]

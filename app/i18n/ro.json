@@ -1,7 +1,7 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "Portofel carduri OSS"
+            "name": "Dastavez Wallet"
         },
         "ios": {
             "info": {
@@ -12,9 +12,9 @@
             }
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
-            "name": "OSS Scanare Documente"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "a3",
@@ -30,7 +30,7 @@
     "always": "întotdeauna",
     "always_prompt_crop_edit": "întreabă întotdeauna pentru editarea regiunilor documentelor",
     "app": {
-        "name": "Scanner de documente OSS"
+        "name": "Dastavez Scanner"
     },
     "appearance": "Aspect",
     "appearance_settings": "teme și alte setări de aspect",

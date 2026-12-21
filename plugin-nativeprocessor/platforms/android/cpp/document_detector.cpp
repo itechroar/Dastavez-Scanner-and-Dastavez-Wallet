@@ -383,7 +383,7 @@ JNI_OnLoad(JavaVM *vm, void *reserved)
 }
 
 extern "C" JNIEXPORT jobject JNICALL
-Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativeScan(JNIEnv *env,
+Java_com_itechroar_dastavezscanner_CustomImageAnalysisCallback_00024Companion_nativeScan(JNIEnv *env,
                                                                                       jobject thiz,
                                                                                       jobject src_bitmap,
                                                                                       jint shrunk_image_height,
@@ -393,7 +393,7 @@ Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativ
 }
 
 //extern "C" JNIEXPORT jobject JNICALL
-//Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativeBufferScan(JNIEnv *env,
+//Java_com_itechroar_dastavezscanner_CustomImageAnalysisCallback_00024Companion_nativeBufferScan(JNIEnv *env,
 //                                                                                      jobject thiz,
 //                                                                                            jint width, jint height, jint chromaPixelStride, jobject buffer1,
 //                                                                                            jint rowStride1, jobject buffer2, jint rowStride2, jobject buffer3,
@@ -405,7 +405,7 @@ Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativ
 //}
 
 // extern "C" JNIEXPORT jstring JNICALL
-// Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativeScanAndQRCode(JNIEnv *env,
+// Java_com_itechroar_dastavezscanner_CustomImageAnalysisCallback_00024Companion_nativeScanAndQRCode(JNIEnv *env,
 //                                                                                       jobject thiz,
 //                                                                                       jobject src_bitmap,
 //                                                                                       jint shrunk_image_height,
@@ -416,7 +416,7 @@ Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativ
 //     return native_scan_qrcode(env, thiz, src_bitmap, shrunk_image_height, image_rotation, options, scale);
 // }
 extern "C" JNIEXPORT jstring JNICALL
-Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativeScanJSON(JNIEnv *env,
+Java_com_itechroar_dastavezscanner_CustomImageAnalysisCallback_00024Companion_nativeScanJSON(JNIEnv *env,
                                                                                           jobject thiz,
                                                                                           jobject src_bitmap,
                                                                                           jint shrunk_image_height,
@@ -427,7 +427,7 @@ Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativ
     return native_scan_json(env, thiz, src_bitmap, shrunk_image_height, image_rotation, scale, options);
 }
 //extern "C" JNIEXPORT jstring JNICALL
-//Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativeScanJSONFromProxy(JNIEnv *env,
+//Java_com_itechroar_dastavezscanner_CustomImageAnalysisCallback_00024Companion_nativeScanJSONFromProxy(JNIEnv *env,
 //                                                                                          jobject thiz,
 //                                                                                        jint width, jint height, jint chromaPixelStride, jobject buffer1,
 //                                                                                        jint rowStride1, jobject buffer2, jint rowStride2, jobject buffer3,
@@ -439,7 +439,7 @@ Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativ
 //    return native_scan_json_buffer_with_image(env, thiz, width, height, chromaPixelStride, buffer1, rowStride1, buffer2, rowStride2, buffer3 , rowStride3, shrunk_image_height, image_rotation, out_bitmap);
 //}
 //extern "C" JNIEXPORT jstring JNICALL
-//Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativeScanJSONFromProxyOnePlane(JNIEnv *env,
+//Java_com_itechroar_dastavezscanner_CustomImageAnalysisCallback_00024Companion_nativeScanJSONFromProxyOnePlane(JNIEnv *env,
 //                                                                                          jobject thiz,
 //                                                                                        jint width, jint height, jobject buffer1,
 //                                                                                        jint rowStride1,
@@ -450,7 +450,7 @@ Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativ
 //    return native_scan_json_buffer_with_image_one_plane(env, thiz, width, height, buffer1, rowStride1, shrunk_image_height, image_rotation, out_bitmap);
 //}
 extern "C" JNIEXPORT jstring JNICALL
-Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativeColorPalette(JNIEnv *env,
+Java_com_itechroar_dastavezscanner_CustomImageAnalysisCallback_00024Companion_nativeColorPalette(JNIEnv *env,
                                                                                           jobject thiz,
                                                                                           jobject src_bitmap,
                                                                                           jint shrunk_image_height,
@@ -461,7 +461,7 @@ Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativ
     return native_color_palette(env, thiz, src_bitmap, shrunk_image_height, colorsFilterDistanceThreshold, nbColors, colorPalette);
 }
 extern "C" JNIEXPORT jstring JNICALL
-Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativeBufferScanJSON(JNIEnv *env,
+Java_com_itechroar_dastavezscanner_CustomImageAnalysisCallback_00024Companion_nativeBufferScanJSON(JNIEnv *env,
                                                                                           jobject thiz,
                                                                                                 jint width, jint height, jint chromaPixelStride, jobject buffer1,
                                                                                                 jint rowStride1, jobject buffer2, jint rowStride2, jobject buffer3,
@@ -473,7 +473,7 @@ Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativ
 }
 
 extern "C" JNIEXPORT void JNICALL
-Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativeCrop(JNIEnv *env,
+Java_com_itechroar_dastavezscanner_CustomImageAnalysisCallback_00024Companion_nativeCrop(JNIEnv *env,
                                                                                       jobject thiz,
                                                                                       jobject src_bitmap,
                                                                                       jstring points,
@@ -484,7 +484,7 @@ Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativ
 }
 
 extern "C" JNIEXPORT jstring JNICALL
-Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativeOCR(JNIEnv *env,
+Java_com_itechroar_dastavezscanner_CustomImageAnalysisCallback_00024Companion_nativeOCR(JNIEnv *env,
                                                                                      jobject thiz,
                                                                                      jobject src_bitmap,
                                                                                      jstring options,
@@ -493,7 +493,7 @@ Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativ
     return native_ocr(env, thiz, src_bitmap, options, progressInterface);
 }
 extern "C" JNIEXPORT jstring JNICALL
-Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativeQRCodeRead(JNIEnv *env,
+Java_com_itechroar_dastavezscanner_CustomImageAnalysisCallback_00024Companion_nativeQRCodeRead(JNIEnv *env,
                                                                                             jobject thiz,
                                                                                             jobject src_bitmap,
                                                                                             jstring options,
@@ -504,7 +504,7 @@ Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativ
 
 
 extern "C" JNIEXPORT jstring JNICALL
-Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativeQRCodeReadBuffer(JNIEnv *env,
+Java_com_itechroar_dastavezscanner_CustomImageAnalysisCallback_00024Companion_nativeQRCodeReadBuffer(JNIEnv *env,
                                                                                             jobject thiz,
                                                                                                   jint width, jint height, jint rotation, jobject buffer1,
                                                                                                   jint rowStride1,
@@ -515,7 +515,7 @@ Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativ
 
 
 extern "C" JNIEXPORT void JNICALL
-Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_testImageProxyToBitmap(JNIEnv *env,
+Java_com_itechroar_dastavezscanner_CustomImageAnalysisCallback_00024Companion_testImageProxyToBitmap(JNIEnv *env,
                                                                                                 jobject thiz,
                                                                                                 jint width, jint height, jint chromaPixelStride, jobject buffer1,
                                                                                                 jint rowStride1, jobject buffer2, jint rowStride2, jobject buffer3,
@@ -524,13 +524,13 @@ Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_testI
     testImageProxyToBitmap(env, thiz, width, height, chromaPixelStride, buffer1, rowStride1, buffer2, rowStride2, buffer3 , rowStride3, out_bitmap);
 }
 extern "C" JNIEXPORT jobject JNICALL
-Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativeGenerateQRCode(JNIEnv *env, jobject thiz, jstring text_, jstring format_, jint width, jint height, jstring options_)
+Java_com_itechroar_dastavezscanner_CustomImageAnalysisCallback_00024Companion_nativeGenerateQRCode(JNIEnv *env, jobject thiz, jstring text_, jstring format_, jint width, jint height, jstring options_)
 {
     return generateQRCode(env, thiz, text_, format_, width, height, options_);
 }
 extern "C"
 JNIEXPORT jstring JNICALL
-Java_com_akylas_documentscanner_CustomImageAnalysisCallback_00024Companion_nativeGenerateQRCodeSVG(
+Java_com_itechroar_dastavezscanner_CustomImageAnalysisCallback_00024Companion_nativeGenerateQRCodeSVG(
         JNIEnv *env, jobject thiz, jstring text_, jstring format_, jint size_hint,
         jstring options_) {
 #ifdef  WITH_QRCODE

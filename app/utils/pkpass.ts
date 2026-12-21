@@ -530,7 +530,7 @@ export function convertPKPassDataToEspassJson(pass: PKPass, lang: string): any {
         accentColor: passData.backgroundColor,
         labelColor: passData.labelColor,
         creator: passData.teamIdentifier || '',
-        app: 'cardwallet',
+        app: 'dastavezwallet',
         fields,
         ...(barCode ? { barCode } : {}),
         ...(locations.length ? { locations } : {}),

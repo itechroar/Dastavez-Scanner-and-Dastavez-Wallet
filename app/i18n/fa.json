@@ -1,7 +1,7 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "کیف پول کارت Wallet"
+            "name": "Dastavez Wallet"
         },
         "ios": {
             "info": {
@@ -12,9 +12,9 @@
             }
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
-            "name": "OSS پویش‌گر اسناد"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "a3",
@@ -32,7 +32,7 @@
     "always_prompt_crop_edit": "همیشه برای ویرایش ناحیه سند پرس‌وجو شود",
     "always_prompt_crop_edit_desc": "هنگام عکاسی از دوربین بدون حالت چندتایی، فعال کردن این گزینه اطمینان می‌دهد که همیشه از شما خواسته می‌شود ناحیه سند را پیش از ایجاد سند تأیید یا ویرایش کنید",
     "app": {
-        "name": "پویش‌گر اسناد OSS"
+        "name": "Dastavez Scanner"
     },
     "appearance": "ظاهر",
     "appearance_settings": "تنظیمات پوسته و دیگر تنظیمات ظاهری",

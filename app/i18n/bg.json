@@ -1,7 +1,7 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "OSS Портфейл"
+            "name": "Dastavez Wallet"
         },
         "ios": {
             "info": {
@@ -12,9 +12,9 @@
             }
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
-            "name": "OSS Скенер на документи"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "А3",
@@ -41,7 +41,7 @@
     "always_show_card_name": "винаги показвай имената на картите",
     "api_token": "API токен",
     "app": {
-        "name": "OSS Скенер на документи"
+        "name": "Dastavez Scanner"
     },
     "appearance": "Външен вид",
     "appearance_settings": "тема и други настройки на външния вид",

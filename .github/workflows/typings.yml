@@ -3,13 +3,13 @@ name: 'typings'
 on:
     workflow_dispatch:
         inputs:
-            documentscanner:
-                description: 'Release DocumentScanner'
+            dastavezscanner:
+                description: 'Release DastavezScanner'
                 required: true
                 default: true
                 type: boolean
-            cardwallet:
-                description: 'Release CardWallet'
+            dastavezwallet:
+                description: 'Release DastavezWallet'
                 required: true
                 default: false
                 type: boolean
@@ -25,32 +25,32 @@ on:
             #   type: boolean
 
 jobs:
-    # typings-documentscanner-android:
+    # typings-dastavezscanner-android:
     #   uses: Akylas/app-tools/.github/workflows/generate_typings_android.yml@main
-    #   if: github.event.inputs.android == 'true' && github.event.inputs.documentscanner == 'true'
+    #   if: github.event.inputs.android == 'true' && github.event.inputs.dastavezscanner == 'true'
     #   with:
-    #     flavor: documentscanner
+    #     flavor: dastavezscanner
 
     #   secrets: inherit
 
-    # typings-cardwallet-android:
+    # typings-dastavezwallet-android:
     #   uses: Akylas/app-tools/.github/workflows/generate_typings_android.yml@main
-    #   if: github.event.inputs.android == 'true' && github.event.inputs.cardwallet == 'true'
+    #   if: github.event.inputs.android == 'true' && github.event.inputs.dastavezwallet == 'true'
     #   with:
-    #     flavor: cardwallet
+    #     flavor: dastavezwallet
     #     logging: false
     #   secrets: inherit
 
-    typings-documentscanner-ios:
+    typings-dastavezscanner-ios:
         uses: ossappscollective/app-tools/.github/workflows/generate_typings_ios.yml@main
-        if: github.event.inputs.ios == 'true' && github.event.inputs.documentscanner == 'true'
+        if: github.event.inputs.ios == 'true' && github.event.inputs.dastavezscanner == 'true'
         with:
-            flavor: documentscanner
+            flavor: dastavezscanner
         secrets: inherit
 
-    typings-cardwallet-ios:
+    typings-dastavezwallet-ios:
         uses: ossappscollective/app-tools/.github/workflows/generate_typings_ios.yml@main
-        if: github.event.inputs.ios == 'true' && github.event.inputs.cardwallet == 'true'
+        if: github.event.inputs.ios == 'true' && github.event.inputs.dastavezwallet == 'true'
         with:
-            flavor: cardwallet
+            flavor: dastavezwallet
         secrets: inherit

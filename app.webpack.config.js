@@ -239,7 +239,7 @@ module.exports = (env, params = {}) => {
         __APP_ID__: `"${appId}"`,
         __APP_VERSION__: `"${appVersion}"`,
         __APP_BUILD_NUMBER__: `${parseInt(buildNumber, 10)}`,
-        CARD_APP: appId === 'com.akylas.cardwallet',
+        CARD_APP: appId === 'com.itechroar.dastavezwallet',
         SUPPORTED_LOCALES: JSON.stringify(supportedLocales),
         SUPPORTED_COLOR_THEMES: JSON.stringify(supportedColorThemes),
         APP_DEFAULT_COLOR_THEME: `"default"`,
@@ -261,7 +261,7 @@ module.exports = (env, params = {}) => {
         PLAY_STORE_BUILD: playStoreBuild,
         STORE_LINK: `"${isAndroid ? `https://play.google.com/store/apps/details?id=${appId}` : `https://itunes.apple.com/app/id${APP_STORE_ID}`}"`,
         STORE_REVIEW_LINK: `"${isIOS ? `https://itunes.apple.com/app/id${APP_STORE_ID}?action=write-review` : `market://details?id=${appId}`}"`,
-        SPONSOR_URL: '"https://github.com/sponsors/farfromrefug"',
+        SPONSOR_URL: '"https://github.com/sponsors/YOUR-SPONSOR-ID"',
         DEV_LOG: !!devlog
     };
     Object.assign(config.plugins.find((p) => p.constructor.name === 'CompatDefinePlugin').definitions, defines);

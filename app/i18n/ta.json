@@ -1,7 +1,7 @@
 {
-    "$com.akylas.cardwallet": {
+    "$com.itechroar.dastavezwallet": {
         "app": {
-            "name": "OSS அட்டை பணப்பையை"
+            "name": "Dastavez Wallet"
         },
         "ios": {
             "info": {
@@ -12,9 +12,9 @@
             }
         }
     },
-    "$com.akylas.documentscanner": {
+    "$com.itechroar.dastavezscanner": {
         "app": {
-            "name": "OSS ஆவண ச்கேனர்"
+            "name": "Dastavez Scanner"
         }
     },
     "a3": "இருங்கள்",
@@ -32,7 +32,7 @@
     "always_prompt_crop_edit": "ஆவண பிராந்திய திருத்தத்திற்கு எப்போதும் தூண்டுதல்",
     "always_prompt_crop_edit_desc": "தொகுதி இல்லாமல் கேமராவிலிருந்து கைப்பற்றும்போது, ஆவணத்தை உருவாக்குவதற்கு முன்பு ஆவணப் பகுதியை உறுதிப்படுத்த/திருத்த நீங்கள் எப்போதும் கேட்கப்படுவதை உறுதிசெய்கிறீர்கள்",
     "app": {
-        "name": "OSS ஆவண ச்கேனர்"
+        "name": "Dastavez Scanner"
     },
     "appearance": "தோற்றம்",
     "appearance_settings": "கருப்பொருள் மற்றும் பிற தோற்ற அமைப்புகள்",
