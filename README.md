@@ -17,4 +17,6 @@ Without `APP_ID` the Scanner is built.
 4. Prebuilt OpenCV and Tesseract libraries are fetched by `scripts/native-libs/fetch.sh` (defaults to the upstream release assets) or built with `scripts/native-libs/build.sh`.
 5. `zxingcpp/` and `tools/` are vendored in this repo as plain files, so skip the submodule step and run `yarn install`.
 
+Licensed under Apache-2.0 or MIT, at your option (see `LICENSE`).
+
 Architecture and module guide: `docs/ARCHITECTURE.md`.

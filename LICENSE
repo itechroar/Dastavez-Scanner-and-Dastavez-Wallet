@@ -1,60 +1,28 @@
 Dastavez Scanner and Dastavez Wallet
-Proprietary Software License
 
-Copyright (c) 2026 I3 Mitrakosh Infotech Private Limited. All rights reserved.
-Project: https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet
+Copyright (c) 2026 I3 Mitrakosh Infotech Private Limited
+https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet
 
-1. DEFINITIONS
-"Software" means the source code, binaries, documentation and original artwork
-in this repository that are authored by or for I3 Mitrakosh Infotech Private
-Limited ("Licensor"). "Third-Party Components" means everything in this
-repository that Licensor did not author, including code derived from
-OSS-DocumentScanner, the vendored directories zxingcpp/ and tools/, and
-dependencies installed through a package manager.
+Licensed under either of
 
-2. GRANT
-Licensor grants you a non-exclusive, non-transferable, revocable licence to
-view the source code and to build and run the Software for your own personal or
-internal evaluation purposes.
+  * Apache License, Version 2.0 (LICENSE-APACHE)
+  * MIT license (LICENSE-MIT)
 
-3. RESTRICTIONS
-Without Licensor's prior written permission you may not: (a) copy, modify,
-merge, publish, distribute, sublicense, sell or host the Software or any
-substantial part of it, or any app or service built from it; (b) use the
-names "Dastavez", "Dastavez Scanner", "Dastavez Wallet" or "I3 Mitrakosh", or
-the logos and artwork, as your own or in a way that suggests endorsement;
-(c) remove or alter any copyright or licence notice.
+at your option.
 
-4. THIRD-PARTY COMPONENTS
-Third-Party Components remain under their own licences, which are not changed
-by this licence. In particular, the code derived from OSS-DocumentScanner is
-Copyright (c) 2022 Martin Guillon, released under the MIT License, and its full
-notice is kept in THIRD_PARTY_NOTICES_upstream_MIT.txt, which must not be
-deleted. Nothing in this licence limits the rights the MIT License gives you in
-that code as it appears in its original upstream form
-(https://github.com/ossappscollective/OSS-DocumentScanner). zxingcpp/ and
-tools/ carry their own licence files.
+Unless you explicitly state otherwise, any contribution intentionally submitted
+for inclusion in this project by you, as defined in the Apache-2.0 license,
+shall be dual licensed as above, without any additional terms or conditions.
 
-5. OWNERSHIP
-Licensor keeps all right, title and interest in the Software. No rights are
-granted except those stated here.
+------------------------------------------------------------------------------
+Third-party code
 
-6. NO WARRANTY
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-NON-INFRINGEMENT.
+Portions of this software are derived from OSS-DocumentScanner
+(https://github.com/ossappscollective/OSS-DocumentScanner), which is
+Copyright (c) 2022 Martin Guillon and released under the MIT License. The MIT
+License requires its copyright and permission notice to stay with all copies or
+substantial portions of that work, so the full notice is kept in
+THIRD_PARTY_NOTICES_upstream_MIT.txt. Do not delete that file.
 
-7. LIMITATION OF LIABILITY
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, LICENSOR IS NOT LIABLE FOR ANY INDIRECT,
-INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR FOR ANY CLAIM ARISING FROM THE
-USE OF THE SOFTWARE.
-
-8. TERMINATION
-This licence ends automatically if you breach it. On termination you must stop
-using the Software and delete all copies.
-
-9. GOVERNING LAW
-This licence is governed by the laws of India. Courts at Licensor's registered
-office have exclusive jurisdiction.
-
-For other licensing (commercial use, redistribution), contact Licensor.
+The directories zxingcpp/ and tools/ and all package-manager dependencies carry
+their own licences, which this file does not change.
