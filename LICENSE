@@ -1,12 +1,15 @@
-Copyright (c) 2026 [YOUR NAME OR COMPANY]
+Copyright (c) 2026 I3 Mitrakosh Infotech Private Limited
 
 [PASTE YOUR OWN LICENSE TEXT HERE]
 
 ------------------------------------------------------------------------------
+Dastavez Scanner and Dastavez Wallet:
+https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet
+
 Portions of this software are derived from OSS-DocumentScanner
 (https://github.com/ossappscollective/OSS-DocumentScanner), which is
 Copyright (c) 2022 Martin Guillon and released under the MIT License.
 The MIT License requires that its copyright and permission notice stay with
 all copies or substantial portions of that work, so the full notice is kept in
 THIRD_PARTY_NOTICES_upstream_MIT.txt. Do not delete that file.
-Bundled submodules (zxingcpp/, tools/) carry their own licenses.
+Bundled directories (zxingcpp/, tools/) carry their own licenses.
