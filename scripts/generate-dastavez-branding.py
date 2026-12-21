@@ -79,6 +79,8 @@ def icon_svg(app, palette, size, shape='square'):
     bg = palette['bg']
     if shape == 'round':
         background = f'<circle cx="54" cy="54" r="54" fill="{bg}"/>'
+    elif shape == 'none':
+        background = ''
     elif shape == 'rounded':
         background = f'<rect width="108" height="108" rx="26" fill="{bg}"/>'
     else:
@@ -158,6 +160,34 @@ def feature_graphic(app, tagline, palette):
     return render(svg)
 
 
+def mono_svg(app):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 108 108">'
+            f'<g transform="translate(7 7) scale(.94)">{shapes_svg(app, APPS[app]["light"], mono=True)}</g></svg>')
+
+
+def write_graphics(app, spec):
+    """Replaces the root graphics/ artwork (store PNGs and SVG variants) for one app."""
+    graphics = ROOT / 'graphics'
+    light, night = spec['light'], spec['night']
+    scanner = app == 'documentscanner'
+    stem = 'documentscanner' if scanner else 'cardwallet'
+    svgs = {
+        f'icon_{stem}.svg': icon_svg(app, light, 1024, 'rounded'),
+        f'icon_{stem}_dark.svg': icon_svg(app, night, 1024, 'rounded'),
+        f'icon_{stem}_transparent.svg': icon_svg(app, light, 1024, 'none'),
+        f'icon_{stem}_monochrome.svg': mono_svg(app),
+        f'{stem}-icon.svg': icon_svg(app, light, 1024, 'rounded'),
+    }
+    for name, svg in svgs.items():
+        write(graphics / name, svg)
+    save_png(render(icon_svg(app, light, 1024, 'square')), graphics / ('appstore.png' if scanner else 'appstore_cardwallet.png'), opaque=True)
+    save_png(render(icon_svg(app, light, 512, 'square')), graphics / ('icon.png' if scanner else 'icon_cardwallet.png'), opaque=True)
+    if scanner:
+        save_png(render(icon_svg(app, light, 512, 'square')), graphics / 'ic_launcher-playstore.png', opaque=True)
+        save_png(render(icon_svg(app, light, 512, 'rounded')), graphics / 'logo.png')
+        save_png(feature_graphic(app, spec['taglines']['en-US'], light), graphics / 'featureGraphic.png', opaque=True)
+
+
 def main():
     for app, spec in APPS.items():
         light, night = spec['light'], spec['night']
@@ -202,6 +232,7 @@ def main():
         # masters for the README and design work
         write(MASTER / f'dastavez-{"scanner" if app == "documentscanner" else "wallet"}-icon.svg', icon_svg(app, light, 1024, 'rounded'))
         save_png(render(icon_svg(app, light, 512, 'rounded')), MASTER / f'dastavez-{"scanner" if app == "documentscanner" else "wallet"}-icon.png')
+        write_graphics(app, spec)
         print(f'{app}: done')
 
 

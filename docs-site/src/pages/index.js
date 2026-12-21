@@ -365,14 +365,14 @@ function OpenSource() {
                     </Translate>
                 </p>
                 <div className={styles.badges}>
-                    <a href="https://github.com/ossappscollective/OSS-DocumentScanner/stargazers">
-                        <img src="https://img.shields.io/github/stars/ossappscollective/OSS-DocumentScanner?style=flat" alt="GitHub stars" height="20" />
+                    <a href="https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/stargazers">
+                        <img src="https://img.shields.io/github/stars/itechroar/Dastavez-Scanner-and-Dastavez-Wallet?style=flat" alt="GitHub stars" height="20" />
                     </a>
-                    <a href="https://github.com/ossappscollective/OSS-DocumentScanner/blob/master/COPYING">
-                        <img src="https://img.shields.io/github/license/ossappscollective/OSS-DocumentScanner" alt="License" height="20" />
+                    <a href="https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/blob/main/LICENSE">
+                        <img src="https://img.shields.io/github/license/itechroar/Dastavez-Scanner-and-Dastavez-Wallet" alt="License" height="20" />
                     </a>
-                    <a href="https://github.com/ossappscollective/OSS-DocumentScanner/releases/">
-                        <img src="https://img.shields.io/github/downloads/ossappscollective/OSS-DocumentScanner/total.svg" alt="Downloads" height="20" />
+                    <a href="https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/releases/">
+                        <img src="https://img.shields.io/github/downloads/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/total.svg" alt="Downloads" height="20" />
                     </a>
                     <a href="https://hosted.weblate.org/engage/oss-document-scanner/">
                         <img src="https://hosted.weblate.org/widgets/oss-document-scanner/-/svg-badge.svg" alt="Translation status" height="20" />
@@ -474,7 +474,7 @@ function StructuredData() {
         installUrl: app.appStore,
         license: 'https://opensource.org/license/mit',
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-        author: { '@type': 'Organization', name: 'Akylas' }
+        author: { '@type': 'Organization', name: 'itechroar' }
     });
     const data = {
         '@context': 'https://schema.org',

@@ -44,7 +44,7 @@ This serves the built website locally for testing before deployment.
 
 The site is automatically deployed to GitHub Pages when changes are pushed to the `main` branch via the GitHub Actions workflow at `.github/workflows/deploy.yml`.
 
-The site will be available at: https://akylas.github.io/OSS-DocumentScanner/
+The site will be available at: https://itechroar.github.io/Dastavez-Scanner-and-Dastavez-Wallet/
 
 ## Project Structure
 

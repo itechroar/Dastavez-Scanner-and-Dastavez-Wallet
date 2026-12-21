@@ -23,8 +23,8 @@ const config = {
 
     // GitHub pages deployment config.
     // If you aren't using GitHub pages, you don't need these.
-    organizationName: 'OSS-DocumentScanner', // Usually your GitHub org/user name.
-    projectName: 'OSS-DocumentScanner', // Usually your repo name.
+    organizationName: 'itechroar', // Usually your GitHub org/user name.
+    projectName: 'Dastavez-Scanner-and-Dastavez-Wallet', // Usually your repo name.
     trailingSlash: false,
 
     onBrokenLinks: 'throw',
@@ -47,7 +47,7 @@ const config = {
             tagName: 'meta',
             attributes: {
                 name: 'author',
-                content: 'Akylas'
+                content: 'itechroar'
             }
         },
         {
@@ -102,7 +102,7 @@ const config = {
                     sidebarPath: './sidebars.js',
                     // Please change this to your repo.
                     // Remove this to remove the "edit this page" links.
-                    editUrl: 'https://github.com/ossappscollective/OSS-DocumentScanner/tree/main/docs-site/'
+                    editUrl: 'https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/tree/main/docs-site/'
                 },
                 blog: false,
                 theme: {
@@ -183,7 +183,7 @@ const config = {
                         position: 'right'
                     },
                     {
-                        href: 'https://github.com/ossappscollective/OSS-DocumentScanner',
+                        href: 'https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet',
                         label: 'GitHub',
                         position: 'right'
                     },
@@ -237,7 +237,7 @@ const config = {
                         items: [
                             {
                                 label: 'GitHub Issues',
-                                href: 'https://github.com/ossappscollective/OSS-DocumentScanner/issues'
+                                href: 'https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/issues'
                             },
                             {
                                 label: 'Weblate Translations',
@@ -258,7 +258,7 @@ const config = {
                         items: [
                             {
                                 label: 'GitHub Releases',
-                                href: 'https://github.com/ossappscollective/OSS-DocumentScanner/releases'
+                                href: 'https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/releases'
                             },
                             {
                                 label: 'Google Play (Scanner)',

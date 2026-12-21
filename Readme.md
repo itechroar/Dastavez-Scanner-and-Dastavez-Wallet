@@ -29,7 +29,7 @@ Open Source app to scan your documents.
 
 You can,
 
-- [Create an issue here](https://github.com/ossappscollective/OSS-DocumentScanner/issues)
+- [Create an issue here](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/issues)
 
 ## Languages: [<img align="right" src="https://hosted.weblate.org/widgets/oss-document-scanner/-/287x66-white.png" alt="Übersetzungsstatus" />](https://hosted.weblate.org/engage/oss-document-scanner/?utm_source=widget)
 
@@ -89,7 +89,7 @@ This app also uses opencv and tesseract. I did not include the libraries in git 
 There are 3 ways to install them:
 
 - reproducible, selected by version (Android, iOS and Mac Catalyst): `scripts/native-libs/fetch.sh <opencv_version> <tesseract_version> all` downloads a build of the `build-native-libs` workflow, or build locally with `scripts/native-libs/build.sh`. See [scripts/native-libs/README.md](scripts/native-libs/README.md)
-- download from [here](https://github.com/ossappscollective/OSS-DocumentScanner/releases/tag/dev_resources) and uncompress them at the root
+- download from [here](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/releases/tag/dev_resources) and uncompress them at the root
 - build them yourself:
 
 #### OpenCV

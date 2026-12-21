@@ -11,13 +11,13 @@ Aidez à améliorer cette documentation ! Nous accueillons les contributions de 
 
 ## Démarrage Rapide
 
-1. **Forkez le dépôt** : [github.com/ossappscollective/OSS-DocumentScanner](https://github.com/ossappscollective/OSS-DocumentScanner)
+1. **Forkez le dépôt** : [github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet)
 
 2. **Clonez votre fork** :
 
     ```bash
-    git clone https://github.com/VOTRE_UTILISATEUR/OSS-DocumentScanner.git
-    cd OSS-DocumentScanner/docs-site
+    git clone https://github.com/VOTRE_UTILISATEUR/Dastavez-Scanner-and-Dastavez-Wallet.git
+    cd Dastavez-Scanner-and-Dastavez-Wallet/docs-site
     ```
 
 3. **Installez les dépendances** :
@@ -261,8 +261,8 @@ Brève description des modifications
 
 ## Obtenir de l'Aide
 
-- **Questions** : Ouvrez une [Discussion GitHub](https://github.com/ossappscollective/OSS-DocumentScanner/discussions)
-- **Bugs** : Ouvrez une [Issue GitHub](https://github.com/ossappscollective/OSS-DocumentScanner/issues)
+- **Questions** : Ouvrez une [Discussion GitHub](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/discussions)
+- **Bugs** : Ouvrez une [Issue GitHub](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/issues)
 - **Chat** : Rejoignez la communauté sur GitHub
 
 ## Reconnaissance

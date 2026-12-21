@@ -37,9 +37,9 @@ Les deux applications partagent des fonctionnalités communes comme la synchroni
 
 ### Où puis-je obtenir de l'aide ?
 
-- **GitHub Issues** : [Signaler des bugs ou demander des fonctionnalités](https://github.com/ossappscollective/OSS-DocumentScanner/issues)
+- **GitHub Issues** : [Signaler des bugs ou demander des fonctionnalités](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/issues)
 - **Cette Documentation** : Parcourez les guides et tutoriels
-- **Code Source** : Consultez le [code open source](https://github.com/ossappscollective/OSS-DocumentScanner)
+- **Code Source** : Consultez le [code open source](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet)
 
 ### Comment puis-je contribuer ?
 
@@ -254,7 +254,7 @@ Dastavez Scanner est construit avec :
 
 ### Où se trouve le code source ?
 
-Répertoires clés dans le [dépôt GitHub](https://github.com/ossappscollective/OSS-DocumentScanner) :
+Répertoires clés dans le [dépôt GitHub](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet) :
 
 | Répertoire                | Contenu                         |
 | ------------------------- | ------------------------------- |
@@ -267,7 +267,7 @@ Répertoires clés dans le [dépôt GitHub](https://github.com/ossappscollective
 
 ### Comment puis-je compiler depuis les sources ?
 
-Voir la [section Configuration de Build](https://github.com/ossappscollective/OSS-DocumentScanner#building-setup) dans le README principal.
+Voir la [section Configuration de Build](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet#building-setup) dans le README principal.
 
 ## Intégration de Captures d'Écran Maestro
 
@@ -314,6 +314,6 @@ Gardez ces noms de fichiers exacts pour que les captures générées par Maestro
 
 Si votre question n'est pas répondue ici :
 
-1. Cherchez dans les [issues GitHub existantes](https://github.com/ossappscollective/OSS-DocumentScanner/issues)
-2. [Créez une nouvelle issue](https://github.com/ossappscollective/OSS-DocumentScanner/issues/new) avec votre question
-3. Consultez le [code source](https://github.com/ossappscollective/OSS-DocumentScanner) pour les détails d'implémentation
+1. Cherchez dans les [issues GitHub existantes](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/issues)
+2. [Créez une nouvelle issue](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/issues/new) avec votre question
+3. Consultez le [code source](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet) pour les détails d'implémentation

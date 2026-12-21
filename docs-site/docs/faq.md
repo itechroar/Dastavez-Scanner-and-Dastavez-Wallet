@@ -37,7 +37,7 @@ Both apps share common features like cloud sync, backup, and privacy-first desig
 
 ### Where can I get support?
 
-- **GitHub Issues**: [Report bugs or request features](https://github.com/Akylas/OSS-DocumentScanner/issues)
+- **GitHub Issues**: [Report bugs or request features](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/issues)
 - **This Documentation**: Browse guides and tutorials
 
 ### How can I contribute?
@@ -239,7 +239,7 @@ Dastavez Scanner is built with:
 
 ### Where is source code located?
 
-Key directories in the [GitHub repository](https://github.com/Akylas/OSS-DocumentScanner):
+Key directories in the [GitHub repository](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet):
 
 | Directory | Contents |
 |-----------|----------|
@@ -252,12 +252,12 @@ Key directories in the [GitHub repository](https://github.com/Akylas/OSS-Documen
 
 ### How can I build from source?
 
-See the [Building Setup section](https://github.com/Akylas/OSS-DocumentScanner#building-setup) in the main README.
+See the [Building Setup section](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet#building-setup) in the main README.
 
 ## Still Have Questions?
 
 If your question isn't answered here:
 
-1. Search [existing GitHub issues](https://github.com/Akylas/OSS-DocumentScanner/issues)
-2. [Create a new issue](https://github.com/Akylas/OSS-DocumentScanner/issues/new) with your question
-3. Check the [source code](https://github.com/Akylas/OSS-DocumentScanner) for implementation details
+1. Search [existing GitHub issues](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/issues)
+2. [Create a new issue](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/issues/new) with your question
+3. Check the [source code](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet) for implementation details

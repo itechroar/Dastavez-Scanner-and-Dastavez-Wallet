@@ -11,12 +11,12 @@ Help improve this documentation! We welcome contributions from the community.
 
 ## Quick Start
 
-1. **Fork the repository**: [github.com/Akylas/OSS-DocumentScanner](https://github.com/Akylas/OSS-DocumentScanner)
+1. **Fork the repository**: [github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet)
 
 2. **Clone your fork**:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/OSS-DocumentScanner.git
-   cd OSS-DocumentScanner/docs-site
+   git clone https://github.com/YOUR_USERNAME/Dastavez-Scanner-and-Dastavez-Wallet.git
+   cd Dastavez-Scanner-and-Dastavez-Wallet/docs-site
    ```
 
 3. **Install dependencies**:
@@ -249,8 +249,8 @@ Brief description of changes
 
 ## Getting Help
 
-- **Questions**: Open a [GitHub Discussion](https://github.com/Akylas/OSS-DocumentScanner/discussions)
-- **Bugs**: Open a [GitHub Issue](https://github.com/Akylas/OSS-DocumentScanner/issues)
+- **Questions**: Open a [GitHub Discussion](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/discussions)
+- **Bugs**: Open a [GitHub Issue](https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/issues)
 - **Chat**: Join the community on GitHub
 
 ## Recognition

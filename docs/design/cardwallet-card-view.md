@@ -280,7 +280,7 @@ Menu mapping: `MainList.svelte` builds the view style, folder style and sort men
 
 ## Implementation status
 
-The card list and the components are on draft pull requests 765 to 768 in ossappscollective/OSS-DocumentScanner. This spec stays the target; the gaps below mostly need changes in native plugins (ui-textfield, ui-button, ui-bottomsheet, ui-menu), not different design decisions.
+The card list and the components are on draft pull requests 765 to 768 in itechroar/Dastavez-Scanner-and-Dastavez-Wallet. This spec stays the target; the gaps below mostly need changes in native plugins (ui-textfield, ui-button, ui-bottomsheet, ui-menu), not different design decisions.
 
 | Area | PR | Implemented | Gap against this spec |
 | --- | --- | --- | --- |

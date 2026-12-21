@@ -41,9 +41,9 @@
     "main": "app/bootstrap",
     "description": "NativeScript Application",
     "license": "MIT",
-    "repository": "https://github.com/ossappscollective/OSS-DocumentScanner",
+    "repository": "https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet",
     "bugs": {
-        "url": "https://github.com/ossappscollective/OSS-DocumentScanner/issues"
+        "url": "https://github.com/itechroar/Dastavez-Scanner-and-Dastavez-Wallet/issues"
     },
     "dependencies": {
         "@akylas/kiss-orm": "2.1.14",
