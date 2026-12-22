@@ -135,6 +135,29 @@ bool rectComparatorYThenX(const Rect &a, const Rect &b)
     return getSorkKeyTopToBottomLeftToRight(a) < getSorkKeyTopToBottomLeftToRight(b);
 }
 
+namespace {
+// State shared with tesseract's progress callback (see ETEXT_DESC::cancel_this).
+struct OCRProgressContext {
+    const std::function<void(int)>* callback;
+    int16_t lastProgress;
+    const int* boundRectDone;
+    int boundRectsCount;
+};
+
+bool ocrProgressTrampoline(tesseract::ETEXT_DESC* monitor, int /*left*/, int /*right*/, int /*top*/, int /*bottom*/) {
+    auto* context = static_cast<OCRProgressContext*>(monitor->cancel_this);
+    if (context == nullptr || context->callback == nullptr) {
+        return true;
+    }
+    int16_t progress = monitor->progress;
+    if (progress > context->lastProgress) {
+        (*context->callback)(*context->boundRectDone + progress / context->boundRectsCount);
+        context->lastProgress = progress;
+    }
+    return true;
+}
+} // namespace
+
 std::optional<DocumentOCR::OCRResult> DocumentOCR::detectTextImpl(const Mat &image, Mat &out_img, const DocumentOCR::DetectOptions &options, std::optional<std::function<void(int)>> const& progressLambda)
 {
     //    double t_r = (double) getTickCount();
@@ -245,18 +268,13 @@ std::optional<DocumentOCR::OCRResult> DocumentOCR::detectTextImpl(const Mat &ima
     int boundRectDone = 0;
 
     std::optional<tesseract::ETEXT_DESC> monitor;
-    int16_t lastProgress = 0;
+    OCRProgressContext progressContext{nullptr, 0, &boundRectDone, boundRectsCount};
     if (progressLambda != std::nullopt) {
-        auto progressCallback = [&] (tesseract::ETEXT_DESC* monitor, int left, int right, int top, int bottom) -> bool {
-            int16_t progress = monitor->progress;
-            if (progress > lastProgress) {
-                progressLambda.value()(boundRectDone + progress/boundRectsCount);
-                lastProgress = progress;
-            }
-            return true;
-        };
+        progressContext.callback = &progressLambda.value();
         monitor = tesseract::ETEXT_DESC();
-        monitor->progress_callback2 = progressCallback;
+        // Tesseract only accepts a plain function pointer: the state travels through cancel_this
+        monitor->cancel_this = &progressContext;
+        monitor->progress_callback2 = ocrProgressTrampoline;
     }
     for (int i = 0; i < boundRectsCount; i++)
     {
