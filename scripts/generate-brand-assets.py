@@ -176,7 +176,7 @@ def vector_xml(width_dp, viewport, items, group=None):
         ind += '    '
     for it in items:
         lines.append(f'{ind}<path android:pathData="{it["d"]}" android:fillColor="{it["fill"]}"' +
-                     (f' android:fillType="{it["type"]}"' if it.get('type') else '') + '/>')
+                     (f' android:fillType="{ {"evenodd": "evenOdd", "nonzero": "nonZero"}.get(it["type"], it["type"]) }"' if it.get('type') else '') + '/>')
     if group:
         lines.append('    </group>')
     lines.append('</vector>')
