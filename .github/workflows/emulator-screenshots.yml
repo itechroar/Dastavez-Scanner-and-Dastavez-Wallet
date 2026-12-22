@@ -1,0 +1,119 @@
+name: 'emulator-screenshots'
+
+# Builds an x86_64 debug APK, boots an Android emulator (KVM), launches the app, captures
+# screenshots, UI dumps and logcat, and pushes them to the `ci-screenshots` branch.
+# Uses only this repo's GITHUB_TOKEN. No third-party actions beyond actions/*.
+
+on:
+    workflow_dispatch:
+        inputs:
+            flavor:
+                required: true
+                default: dastavezscanner
+                type: choice
+                options: [dastavezscanner, dastavezwallet]
+            api_level:
+                description: 'Emulator API level'
+                required: true
+                default: '34'
+                type: string
+            opencv_version:
+                required: true
+                default: '4.13.0'
+                type: string
+            tesseract_version:
+                required: true
+                default: '5.5.1'
+                type: string
+
+permissions:
+    contents: write
+
+jobs:
+    shots:
+        runs-on: ubuntu-latest
+        timeout-minutes: 90
+        steps:
+            - uses: actions/checkout@v4
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: 22
+            - uses: actions/setup-java@v4
+              with:
+                  distribution: temurin
+                  java-version: 21
+            - name: Android SDK components
+              run: |
+                  SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+                  yes | "$SDKM" --licenses >/dev/null || true
+                  "$SDKM" --install "platform-tools" "emulator" "system-images;android-${{ inputs.api_level }};google_apis;x86_64"
+            - name: Install JS dependencies
+              run: |
+                  corepack enable
+                  yarn install --immutable
+            - name: Fetch native libs
+              env:
+                  GH_TOKEN: ${{ github.token }}
+              run: scripts/native-libs/fetch.sh ${{ inputs.opencv_version }} ${{ inputs.tesseract_version }} android
+            - name: Install NativeScript CLI
+              run: |
+                  npm i -g @akylas/nativescript-cli@latest --ignore-scripts --legacy-peer-deps
+                  ns package-manager set yarn2
+                  ns usage-reporting disable
+                  ns error-reporting disable
+            - name: Build x86_64 debug APK
+              run: |
+                  mkdir -p ~/.gradle && echo 'abiFilters=x86_64' >> ~/.gradle/gradle.properties
+                  set -a; source .env.ci.${{ inputs.flavor }}; set +a
+                  for attempt in 1 2 3; do
+                    ns build android --env.production=0 && ok=1 && break
+                    echo "::warning::attempt $attempt failed, retrying"; sleep 60
+                  done
+                  [ "${ok:-0}" = 1 ]
+                  find build/${{ inputs.flavor }}/android/app/build/outputs/apk -name '*.apk' | tee apks.txt
+            - name: Enable KVM
+              run: |
+                  echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+                  sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+            - name: Boot emulator
+              run: |
+                  export PATH="$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+                  echo no | avdmanager create avd -n ci -k "system-images;android-${{ inputs.api_level }};google_apis;x86_64" -d pixel_6 --force
+                  nohup emulator -avd ci -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -camera-back virtualscene -no-snapshot > emulator.log 2>&1 &
+                  adb wait-for-device
+                  for i in $(seq 1 90); do
+                    [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ] && break; sleep 5
+                  done
+                  adb shell getprop sys.boot_completed
+                  adb shell settings put global window_animation_scale 0
+                  adb shell settings put global transition_animation_scale 0
+                  adb shell settings put global animator_duration_scale 0
+            - name: Run and capture
+              run: |
+                  export PATH="$ANDROID_HOME/platform-tools:$PATH"
+                  mkdir -p shots
+                  APK=$(head -1 apks.txt)
+                  PKG=$(grep -oP '^[^ ]*' <<< "$(aapt2 dump packagename "$APK" 2>/dev/null || true)")
+                  [ -n "$PKG" ] || PKG=$(ls "$ANDROID_HOME"/build-tools | tail -1 | xargs -I{} "$ANDROID_HOME/build-tools/{}/aapt2" dump packagename "$APK")
+                  echo "package: $PKG"; echo "$PKG" > shots/package.txt
+                  adb install -r -g "$APK" | tee shots/install.txt
+                  adb logcat -c
+                  adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1
+                  sleep 25
+                  snap() { adb exec-out screencap -p > "shots/$1.png"; adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1 && adb pull /sdcard/u.xml "shots/$1.xml" >/dev/null 2>&1 || true; }
+                  snap 01-launch
+                  sleep 10; snap 02-after-10s
+                  adb shell input keyevent KEYCODE_BACK; sleep 3; snap 03-after-back
+                  adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1; sleep 8; snap 04-relaunch
+                  adb shell pidof "$PKG" > shots/pid.txt || echo "NOT RUNNING" > shots/pid.txt
+                  adb logcat -d > shots/logcat.txt
+                  grep -nE "FATAL EXCEPTION|SIGSEGV|SIGABRT|Fatal signal|ANR in" shots/logcat.txt | head -20 > shots/crashes.txt || true
+                  cat shots/pid.txt shots/crashes.txt
+            - name: Publish screenshots to branch ci-screenshots
+              if: always()
+              run: |
+                  git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+                  D=$(mktemp -d); mkdir -p "$D/${{ inputs.flavor }}"; cp -r shots/. "$D/${{ inputs.flavor }}/" || true
+                  git checkout --orphan ci-screenshots-tmp; git rm -rf . -q; cp -r "$D/." .
+                  git add -A; git commit -qm "screenshots for ${{ inputs.flavor }} @ ${{ github.sha }}"
+                  git push -f origin HEAD:ci-screenshots
