@@ -1,0 +1,75 @@
+name: 'build-android-debug'
+
+# Self-contained debug APK build (no secrets, no third-party reusable workflows).
+# Uses the native libs published by the `build-native-libs` workflow.
+
+on:
+    workflow_dispatch:
+        inputs:
+            flavor:
+                description: 'App to build'
+                required: true
+                default: dastavezscanner
+                type: choice
+                options:
+                    - dastavezscanner
+                    - dastavezwallet
+            opencv_version:
+                description: 'OpenCV version of the native-libs release'
+                required: true
+                default: '4.13.0'
+                type: string
+            tesseract_version:
+                description: 'Tesseract version of the native-libs release'
+                required: true
+                default: '5.5.1'
+                type: string
+            ns_cli:
+                description: 'NativeScript CLI npm tag or version'
+                required: true
+                default: 'next'
+                type: string
+
+permissions:
+    contents: read
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        timeout-minutes: 90
+        env:
+            GH_TOKEN: ${{ github.token }}
+        steps:
+            - uses: actions/checkout@v4
+
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: '22'
+
+            - uses: actions/setup-java@v4
+              with:
+                  distribution: temurin
+                  java-version: '21'
+
+            - name: Install JS dependencies
+              run: |
+                  corepack enable
+                  yarn install --immutable
+
+            - name: Fetch native libs
+              run: scripts/native-libs/fetch.sh ${{ inputs.opencv_version }} ${{ inputs.tesseract_version }} android
+
+            - name: Install NativeScript CLI
+              run: npm install -g nativescript@${{ inputs.ns_cli }}
+
+            - name: Build debug APK
+              run: |
+                  set -a; source .env.ci.${{ inputs.flavor }}; set +a
+                  ns build android --env.production=0 --gradleArgs=-PabiFilters=arm64-v8a,armeabi-v7a
+
+            - uses: actions/upload-artifact@v4
+              with:
+                  name: ${{ inputs.flavor }}-debug-apk
+                  path: |
+                      build/${{ inputs.flavor }}/android/app/build/outputs/apk/**/*.apk
+                  if-no-files-found: error
