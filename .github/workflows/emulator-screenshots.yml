@@ -96,10 +96,9 @@ jobs:
             - name: Run and capture
               run: |
                   export PATH="$ANDROID_HOME/platform-tools:$PATH"
-                  mkdir -p shots
+                  mkdir -p shots; date > shots/ran.txt
                   APK=$(head -1 apks.txt)
-                  PKG=$(grep -oP '^[^ ]*' <<< "$(aapt2 dump packagename "$APK" 2>/dev/null || true)")
-                  [ -n "$PKG" ] || PKG=$(ls "$ANDROID_HOME"/build-tools | tail -1 | xargs -I{} "$ANDROID_HOME/build-tools/{}/aapt2" dump packagename "$APK")
+                  PKG=com.itechroar.${{ inputs.flavor }}
                   echo "package: $PKG"; echo "$PKG" > shots/package.txt
                   adb install -r -g "$APK" | tee shots/install.txt
                   adb logcat -c
