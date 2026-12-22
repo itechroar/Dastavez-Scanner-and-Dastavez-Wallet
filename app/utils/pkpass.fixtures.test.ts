@@ -83,6 +83,10 @@ dayjs.extend(LocalizedFormat);
 dayjs.extend(UTC);
 
 const FIXTURES_DIR = nodePath.resolve(__dirname, '../../test_assets/passes');
+// The sample pass files are third-party and are not shipped with this repository:
+// add your own samples under test_assets/passes to run the fixture based tests.
+const HAS_FIXTURES = fs.existsSync(FIXTURES_DIR);
+const describeFixtures = HAS_FIXTURES ? describe : describe.skip;
 const scratchRoot = fs.mkdtempSync(nodePath.join(nodeOs.tmpdir(), 'pkpass-fixtures-'));
 
 const PASS_FIXTURES = [
@@ -128,6 +132,9 @@ beforeAll(async () => {
         fs.mkdirSync(directory, { recursive: true });
         execFileSync('unzip', ['-q', '-o', archive, '-d', directory]);
     });
+    if (!HAS_FIXTURES) {
+        return;
+    }
     for (const fileName of PASS_FIXTURES) {
         parsed.set(fileName, await extractAndParsePKPassFile(fixturePath(fileName), newTargetFolder()));
     }
@@ -247,7 +254,7 @@ const OVERVIEW: {
     }
 ];
 
-describe.each(OVERVIEW)('$fileName', ({ barcodeFormat, displayName, fileName, imageKeys, passType, rendererFormat, style, transitIcon }) => {
+describeFixtures.each(OVERVIEW)('$fileName', ({ barcodeFormat, displayName, fileName, imageKeys, passType, rendererFormat, style, transitIcon }) => {
     it('is accepted as a pass file', () => {
         expect(isPKPassFile(fixturePath(fileName))).toBe(true);
     });
@@ -290,7 +297,7 @@ describe.each(OVERVIEW)('$fileName', ({ barcodeFormat, displayName, fileName, im
     });
 });
 
-describe('Eurowings.pkpass', () => {
+describeFixtures('Eurowings.pkpass', () => {
     it('keeps the boarding pass fields in their sections', () => {
         const structure = getPass('Eurowings.pkpass').getPassStructure();
         expect(structure.headerFields.map((field) => field.value)).toEqual(['B61', '12D']);
@@ -367,7 +374,7 @@ describe('Eurowings.pkpass', () => {
     });
 });
 
-describe('Eurowings(1).pkpass (barcode but no boardingPass structure)', () => {
+describeFixtures('Eurowings(1).pkpass (barcode but no boardingPass structure)', () => {
     it('falls back to the generic style with no structure at all', () => {
         const pass = getPass('Eurowings(1).pkpass');
         expect(pass.getPassStyle()).toBe(PKPassStyle.Generic);
@@ -388,7 +395,7 @@ describe('Eurowings(1).pkpass (barcode but no boardingPass structure)', () => {
     });
 });
 
-describe('Eurowings(2).pkpass (boardingPass structure but no barcode)', () => {
+describeFixtures('Eurowings(2).pkpass (boardingPass structure but no barcode)', () => {
     it('has no barcode of any kind', () => {
         const pass = getPass('Eurowings(2).pkpass');
         expect(pass.getPrimaryBarcode()).toBeUndefined();
@@ -403,7 +410,7 @@ describe('Eurowings(2).pkpass (boardingPass structure but no barcode)', () => {
     });
 });
 
-describe('2YRvwooZ8wswnTZZhBbCeR.pkpass (PassKit sample)', () => {
+describeFixtures('2YRvwooZ8wswnTZZhBbCeR.pkpass (PassKit sample)', () => {
     it('prefers the barcodes array and does not duplicate the legacy barcode', () => {
         const pass = getPass('2YRvwooZ8wswnTZZhBbCeR.pkpass');
         expect(pass.passData.barcode).toBeDefined();
@@ -459,7 +466,7 @@ describe('2YRvwooZ8wswnTZZhBbCeR.pkpass (PassKit sample)', () => {
     });
 });
 
-describe('DCBLN24-QLUKT-1-passbook.pkpass (pretix event ticket)', () => {
+describeFixtures('DCBLN24-QLUKT-1-passbook.pkpass (pretix event ticket)', () => {
     it('reads the event ticket sections and hex colours', () => {
         const pass = getPass('DCBLN24-QLUKT-1-passbook.pkpass');
         const structure = pass.getPassStructure();
@@ -482,7 +489,7 @@ describe('DCBLN24-QLUKT-1-passbook.pkpass (pretix event ticket)', () => {
     });
 });
 
-describe('Pass-Example-Generic.pkpass (Apple style sample)', () => {
+describeFixtures('Pass-Example-Generic.pkpass (Apple style sample)', () => {
     it('keeps rgb() colour strings verbatim', () => {
         const { passData } = getPass('Pass-Example-Generic.pkpass');
         expect(passData).toMatchObject({ backgroundColor: 'rgb(90, 90, 90)', foregroundColor: 'rgb(255, 255, 255)', labelColor: 'rgb(255, 255, 255)' });
@@ -513,7 +520,7 @@ describe('Pass-Example-Generic.pkpass (Apple style sample)', () => {
     });
 });
 
-describe('charge_coupon.espass', () => {
+describeFixtures('charge_coupon.espass', () => {
     it('is read from main.json and keeps its id as serial number', () => {
         const { passData } = getPass('charge_coupon.espass');
         expect(fs.existsSync(nodePath.join(parsed.get('charge_coupon.espass').extractedPath, 'pass.json'))).toBe(false);
@@ -561,7 +568,7 @@ describe('charge_coupon.espass', () => {
     });
 });
 
-describe('movie.espass', () => {
+describeFixtures('movie.espass', () => {
     it('converts the accent colour and maps PDF_417 to PDF417', () => {
         const pass = getPass('movie.espass');
         expect(pass.passData.backgroundColor).toBe('#0300FF');
@@ -590,7 +597,7 @@ describe('movie.espass', () => {
     });
 });
 
-describe.each(['spaceport.espass', 'spaceship_boarding.espass'] as const)('%s', (fileName) => {
+describeFixtures.each(['spaceport.espass', 'spaceship_boarding.espass'] as const)('%s', (fileName) => {
     it('is a boarding pass with a generic transit type and an Aztec barcode', () => {
         const pass = getPass(fileName);
         expect(pass.getPassStyle()).toBe(PKPassStyle.BoardingPass);
@@ -629,7 +636,7 @@ describe.each(['spaceport.espass', 'spaceship_boarding.espass'] as const)('%s', 
     });
 });
 
-describe('spaceport.espass versus spaceship_boarding.espass', () => {
+describeFixtures('spaceport.espass versus spaceship_boarding.espass', () => {
     it('only differ by identity, passenger, barcode and accent colour', () => {
         const spaceport = getPass('spaceport.espass').passData;
         const spaceship = getPass('spaceship_boarding.espass').passData;
@@ -643,7 +650,7 @@ describe('spaceport.espass versus spaceship_boarding.espass', () => {
     });
 });
 
-describe('Eurowings.pkpasses (bundle)', () => {
+describeFixtures('Eurowings.pkpasses (bundle)', () => {
     it('contains several passes but is not recognised as a pass file', () => {
         const entries = execFileSync('unzip', ['-Z1', fixturePath('Eurowings.pkpasses')], { encoding: 'utf8' })
             .trim()
@@ -665,7 +672,7 @@ describe('missing file', () => {
     });
 });
 
-describe('formatFieldValue of a date field', () => {
+describeFixtures('formatFieldValue of a date field', () => {
     const getFormatter = () => getPass('Pass-Example-Generic.pkpass');
 
     it('shows the date then the time when it has both styles', () => {
