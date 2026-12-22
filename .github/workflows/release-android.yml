@@ -1,0 +1,146 @@
+name: 'release-android'
+
+# Self-contained signed Android release build.
+# - No third-party reusable workflows; secrets are only read by steps in this file.
+# - Required repository secrets (Settings > Secrets and variables > Actions):
+#     ANDROID_KEYSTORE_BASE64          base64 of your release keystore (.jks)
+#     ANDROID_KEYSTORE_PASSWORD
+#     ANDROID_KEY_ALIAS
+#     ANDROID_KEY_PASSWORD
+# - The version comes from App_Resources/<flavor>/Android/app.gradle (versionName / versionCode);
+#   bump it in a commit before running.
+
+on:
+    workflow_dispatch:
+        inputs:
+            flavor:
+                description: 'App to release'
+                required: true
+                default: dastavezscanner
+                type: choice
+                options:
+                    - dastavezscanner
+                    - dastavezwallet
+            format:
+                description: 'Package format'
+                required: true
+                default: apk
+                type: choice
+                options:
+                    - apk
+                    - aab
+            github_release:
+                description: 'Create a GitHub (draft) release with the files'
+                required: true
+                default: true
+                type: boolean
+            opencv_version:
+                required: true
+                default: '4.13.0'
+                type: string
+            tesseract_version:
+                required: true
+                default: '5.5.1'
+                type: string
+
+permissions:
+    contents: read
+
+jobs:
+    release:
+        runs-on: ubuntu-latest
+        timeout-minutes: 120
+        permissions:
+            contents: write
+        steps:
+            - uses: actions/checkout@v4
+
+            - name: Check signing secrets
+              env:
+                  KS: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+                  KP: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+                  KA: ${{ secrets.ANDROID_KEY_ALIAS }}
+                  KKP: ${{ secrets.ANDROID_KEY_PASSWORD }}
+              run: |
+                  for v in KS KP KA KKP; do
+                    if [ -z "${!v}" ]; then echo "::error::Missing secret for $v (see header of this workflow)"; exit 1; fi
+                  done
+
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: 22
+
+            - uses: actions/setup-java@v4
+              with:
+                  distribution: temurin
+                  java-version: 21
+
+            - name: Complete the Android SDK for the NativeScript doctor
+              run: |
+                  yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
+                  "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platform-tools" "emulator"
+
+            - name: Install JS dependencies
+              run: |
+                  corepack enable
+                  yarn install --immutable
+
+            - name: Fetch native libs
+              env:
+                  GH_TOKEN: ${{ github.token }}
+              run: scripts/native-libs/fetch.sh ${{ inputs.opencv_version }} ${{ inputs.tesseract_version }} android
+
+            - name: Install NativeScript CLI
+              run: |
+                  npm i -g @akylas/nativescript-cli@latest --ignore-scripts --legacy-peer-deps
+                  ns package-manager set yarn2
+                  ns usage-reporting disable
+                  ns error-reporting disable
+
+            - name: Read version
+              id: ver
+              run: |
+                  G=App_Resources/${{ inputs.flavor }}/Android/app.gradle
+                  echo "name=$(grep -oP 'versionName "\K[^"]+' $G)" >> "$GITHUB_OUTPUT"
+                  echo "code=$(grep -oP 'versionCode \K[0-9]+' $G)" >> "$GITHUB_OUTPUT"
+
+            - name: Build signed release
+              env:
+                  KS: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+                  KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+                  KEYSTORE_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+                  KEYSTORE_ALIAS_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+              run: |
+                  KEYSTORE_PATH="$RUNNER_TEMP/release.jks"
+                  echo "$KS" | base64 -d > "$KEYSTORE_PATH"
+                  set -a; source .env.ci.${{ inputs.flavor }}; set +a
+                  FMT=""; [ "${{ inputs.format }}" = "aab" ] && FMT="--aab"
+                  ns build android --release --clean \
+                    --key-store-path "$KEYSTORE_PATH" \
+                    --key-store-password "$KEYSTORE_PASSWORD" \
+                    --key-store-alias "$KEYSTORE_ALIAS" \
+                    --key-store-alias-password "$KEYSTORE_ALIAS_PASSWORD" \
+                    --env.adhoc --env.sentry=0 --env.sourceMap=0 $FMT
+                  rm -f "$KEYSTORE_PATH"
+
+            - name: Collect outputs
+              run: |
+                  mkdir -p out
+                  find build/${{ inputs.flavor }}/android/app/build/outputs -type f \( -name '*.apk' -o -name '*.aab' \) -path '*release*' -exec cp {} out/ \;
+                  ls -l out
+                  test -n "$(ls -A out)"
+
+            - uses: actions/upload-artifact@v4
+              with:
+                  name: ${{ inputs.flavor }}-${{ steps.ver.outputs.name }}-release
+                  path: out/*
+
+            - name: Create draft GitHub release
+              if: inputs.github_release
+              env:
+                  GH_TOKEN: ${{ github.token }}
+              run: |
+                  TAG="${{ inputs.flavor }}-v${{ steps.ver.outputs.name }}"
+                  gh release create "$TAG" out/* --draft --target "${{ github.sha }}" \
+                    --title "${{ inputs.flavor }} ${{ steps.ver.outputs.name }}" \
+                    --notes "Build ${{ steps.ver.outputs.code }} of ${{ inputs.flavor }}"
