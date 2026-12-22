@@ -51,6 +51,11 @@ jobs:
                   distribution: temurin
                   java-version: '21'
 
+            - name: Complete the Android SDK for the NativeScript doctor
+              run: |
+                  yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
+                  "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platform-tools" "emulator" >/dev/null
+
             - name: Install JS dependencies
               run: |
                   corepack enable
