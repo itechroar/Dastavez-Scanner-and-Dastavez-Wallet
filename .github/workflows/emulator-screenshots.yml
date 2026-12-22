@@ -32,7 +32,7 @@ permissions:
 jobs:
     shots:
         runs-on: ubuntu-latest
-        timeout-minutes: 90
+        timeout-minutes: 60
         steps:
             - uses: actions/checkout@v4
             - uses: actions/setup-node@v4
@@ -80,11 +80,14 @@ jobs:
                   export PATH="$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
                   echo no | avdmanager create avd -n ci -k "system-images;android-${{ inputs.api_level }};google_apis;x86_64" -d pixel_6 --force
                   nohup emulator -avd ci -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -camera-back virtualscene -no-snapshot > emulator.log 2>&1 &
-                  adb wait-for-device
-                  for i in $(seq 1 90); do
-                    [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ] && break; sleep 5
+                  booted=0
+                  for i in $(seq 1 72); do
+                    if [ "$(timeout 10 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ]; then booted=1; break; fi
+                    sleep 5
                   done
-                  adb shell getprop sys.boot_completed
+                  if [ $booted != 1 ]; then
+                    echo "::error::emulator did not boot in 6 minutes"; adb devices; tail -n 60 emulator.log; ls -l /dev/kvm; exit 1
+                  fi
                   adb shell settings put global window_animation_scale 0
                   adb shell settings put global transition_animation_scale 0
                   adb shell settings put global animator_duration_scale 0
