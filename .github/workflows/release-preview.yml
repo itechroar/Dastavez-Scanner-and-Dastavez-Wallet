@@ -90,6 +90,10 @@ jobs:
                   path: out
             - name: Checksums
               run: cd out && sha256sum *.apk > SHA256SUMS.txt && cat SHA256SUMS.txt
+            - uses: actions/upload-artifact@v4
+              with:
+                  name: release-bundle
+                  path: out/*
             - name: Create pre-release
               env:
                   GH_TOKEN: ${{ github.token }}
