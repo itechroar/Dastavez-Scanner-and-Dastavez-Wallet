@@ -25,9 +25,9 @@ on:
                 default: '5.5.1'
                 type: string
             ns_cli:
-                description: 'NativeScript CLI npm tag or version'
+                description: 'npm tag or version of @akylas/nativescript-cli (the CLI this project is configured for)'
                 required: true
-                default: 'next'
+                default: 'latest'
                 type: string
 
 permissions:
@@ -60,7 +60,11 @@ jobs:
               run: scripts/native-libs/fetch.sh ${{ inputs.opencv_version }} ${{ inputs.tesseract_version }} android
 
             - name: Install NativeScript CLI
-              run: npm install -g nativescript@${{ inputs.ns_cli }}
+              run: |
+                  npm i -g @akylas/nativescript-cli@${{ inputs.ns_cli }} --ignore-scripts --legacy-peer-deps
+                  ns package-manager set yarn2
+                  ns usage-reporting disable
+                  ns error-reporting disable
 
             - name: Build debug APK
               run: |
