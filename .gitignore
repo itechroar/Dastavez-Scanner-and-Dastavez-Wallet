@@ -104,3 +104,5 @@ opencv/**/*
 tesseract/**/*
 !tesseract/**/README.md
 /app/assets/**/*.html
+!.env.ci
+!.env.ci.*
