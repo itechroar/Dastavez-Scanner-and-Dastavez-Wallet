@@ -1,0 +1,106 @@
+name: 'release-preview'
+
+# Builds debug-signed APKs of both apps and publishes them as a GitHub PRE-release.
+# Debug-signed: fine for testing/sideloading, NOT for the Play Store (use release-android for that).
+# Uses only this repo's GITHUB_TOKEN; no other secrets.
+
+on:
+    workflow_dispatch:
+        inputs:
+            tag:
+                description: 'Release tag'
+                required: true
+                default: 'v2.00.3-preview.1'
+                type: string
+            opencv_version:
+                required: true
+                default: '4.13.0'
+                type: string
+            tesseract_version:
+                required: true
+                default: '5.5.1'
+                type: string
+
+permissions:
+    contents: read
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        timeout-minutes: 90
+        strategy:
+            fail-fast: true
+            matrix:
+                flavor: [dastavezscanner, dastavezwallet]
+        steps:
+            - uses: actions/checkout@v4
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: 22
+            - uses: actions/setup-java@v4
+              with:
+                  distribution: temurin
+                  java-version: 21
+            - name: Complete the Android SDK for the NativeScript doctor
+              run: |
+                  yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
+                  "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platform-tools" "emulator"
+            - name: Install JS dependencies
+              run: |
+                  corepack enable
+                  yarn install --immutable
+            - name: Fetch native libs
+              env:
+                  GH_TOKEN: ${{ github.token }}
+              run: scripts/native-libs/fetch.sh ${{ inputs.opencv_version }} ${{ inputs.tesseract_version }} android
+            - name: Install NativeScript CLI
+              run: |
+                  npm i -g @akylas/nativescript-cli@latest --ignore-scripts --legacy-peer-deps
+                  ns package-manager set yarn2
+                  ns usage-reporting disable
+                  ns error-reporting disable
+            - name: Build debug APK
+              run: |
+                  mkdir -p ~/.gradle && echo 'abiFilters=arm64-v8a,armeabi-v7a' >> ~/.gradle/gradle.properties
+                  set -a; source .env.ci.${{ matrix.flavor }}; set +a
+                  ns build android --env.production=0
+            - name: Collect APKs
+              run: |
+                  mkdir -p out
+                  find build/${{ matrix.flavor }}/android/app/build/outputs/apk -name '*.apk' | while read f; do
+                    cp "$f" "out/${{ matrix.flavor }}-$(basename "$f")"
+                  done
+                  ls -l out; test -n "$(ls -A out)"
+            - uses: actions/upload-artifact@v4
+              with:
+                  name: apks-${{ matrix.flavor }}
+                  path: out/*
+
+    publish:
+        needs: build
+        runs-on: ubuntu-latest
+        permissions:
+            contents: write
+        steps:
+            - uses: actions/checkout@v4
+            - uses: actions/download-artifact@v4
+              with:
+                  pattern: apks-*
+                  merge-multiple: true
+                  path: out
+            - name: Checksums
+              run: cd out && sha256sum *.apk > SHA256SUMS.txt && cat SHA256SUMS.txt
+            - name: Create pre-release
+              env:
+                  GH_TOKEN: ${{ github.token }}
+              run: |
+                  cat > notes.md <<'N'
+                  First preview of **Dastavez Scanner** and **Dastavez Wallet**.
+
+                  - Debug-signed APKs for sideloading and testing (arm64-v8a and armeabi-v7a). Not for the Play Store.
+                  - Pick the file for your app and CPU; most modern phones are arm64-v8a.
+                  - Verify downloads with `SHA256SUMS.txt`.
+                  - Licensed Apache-2.0 OR MIT. Based on OSS-DocumentScanner by Martin Guillon (MIT); see THIRD_PARTY_NOTICES_upstream_MIT.txt.
+                  N
+                  gh release create "${{ inputs.tag }}" out/* --prerelease --target "${{ github.sha }}" \
+                    --title "Dastavez ${{ inputs.tag }} (preview)" --notes-file notes.md
